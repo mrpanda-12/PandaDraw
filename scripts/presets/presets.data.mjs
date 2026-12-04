@@ -1,10 +1,10 @@
 /**
- * The 100 preset pages. `scene` is appended to STYLE_PROMPT and sent to the
+ * The 114 preset pages. `scene` is appended to STYLE_PROMPT and sent to the
  * image generator; the resulting art is traced into a `.pdt` by
  * scripts/import-presets.mjs.
  */
 export const STYLE_PROMPT =
-  "Coloring book page for children. Pure black clean bold outlines on a plain white background, even line weight, simple closed shapes, no shading, no hatching, no grey tones, no colour fill, no text, no watermark, landscape composition, the whole scene fully visible, no border frame, no page edges.";
+  "Simple coloring book page for young children. One main subject plus at most three background elements. Bold uniform black outlines on plain white, big closed shapes, few shapes per page, generous empty space, no small details, no fur strands, no grass blades, no thin spikes, no shading, no hatching, no grey tones, no solid black fill, no text, no watermark, landscape composition, the whole scene fully visible, no border frame, no page edges.";
 
 export const PRESETS = [
   // ------------------------------------------------------------- animals
@@ -13,7 +13,7 @@ export const PRESETS = [
   ["owl-night", "Owl at Night", "animals", ["animals", "detailed"], "a cute owl perched on a branch at night with a crescent moon, stars and two pine trees"],
   ["fish-reef", "Fish on the Reef", "animals", ["animals", "detailed"], "three tropical fish swimming over a coral reef with seaweed, bubbles and shells"],
   ["whale-ocean", "Whale in the Ocean", "animals", ["animals", "easy"], "a friendly whale spouting water in the ocean with waves, a small fish and clouds"],
-  ["bunny-meadow", "Bunny in the Meadow", "animals", ["animals", "easy"], "a cute bunny with long ears sitting among meadow flowers, a butterfly and a sunny sky"],
+  ["bunny-meadow", "Bunny in the Meadow", "animals", ["animals", "easy"], "a bunny with long ears sitting beside one big flower, two clouds and a smiling sun"],
   ["fox-forest", "Fox in the Forest", "animals", ["animals", "detailed"], "a sleepy fox curled up in a forest clearing with pine trees, mushrooms and falling leaves"],
   ["bear-forest", "Bear in the Forest", "animals", ["animals", "easy"], "a friendly bear cub standing in a forest with pine trees, a log and a butterfly"],
   ["panda-bamboo", "Panda with Bamboo", "animals", ["animals", "easy"], "a cute panda eating bamboo shoots with bamboo stalks and leaves around it"],
@@ -27,11 +27,14 @@ export const PRESETS = [
   ["octopus-cave", "Octopus in the Cave", "animals", ["animals", "detailed"], "a smiling octopus with curly tentacles in an underwater cave with shells, starfish and bubbles"],
   ["crab-beach", "Crab on the Beach", "animals", ["animals", "easy"], "a cheerful crab on a sandy beach with a starfish, shells, a bucket and a spade"],
   ["snail-garden", "Snail in the Garden", "animals", ["animals", "easy"], "a snail with a spiral shell on a big leaf with flowers, a mushroom and a ladybug"],
-  ["bee-flowers", "Bee on the Flowers", "animals", ["animals", "easy"], "a smiling bee flying above a patch of big daisies with a sun and small clouds"],
-  ["ladybug-leaf", "Ladybug on a Leaf", "animals", ["animals", "easy"], "a big ladybug with spots on a leaf with smaller ladybugs, grass and a flower"],
+  ["bee-flowers", "Bee on the Flowers", "animals", ["animals", "easy"], "a smiling bee flying over two big daisies with a sun and one cloud"],
+  ["ladybug-leaf", "Ladybug on a Leaf", "animals", ["animals", "easy"], "one big ladybug seen from above with a round spotted body and simple legs, sitting on a single wide leaf"],
   ["butterfly-garden", "Butterfly in the Garden", "animals", ["animals", "detailed"], "a butterfly with big patterned wings above garden flowers, a snail and a sun"],
   ["dino-volcano", "Dinosaur and Volcano", "animals", ["animals", "detailed"], "a friendly long-necked dinosaur in front of a volcano with palm trees, rocks and small eggs"],
-  ["giraffe-savanna", "Giraffe on the Savanna", "animals", ["animals", "detailed"], "a tall giraffe eating leaves from an acacia tree with a sun, clouds and tall grass"],
+  ["dino-trex", "T-Rex Adventure", "animals", ["animals", "easy"], "one friendly T-Rex with a smiling mouth beside two simple palm plants, a big rock and a plain round sun"],
+  ["dino-stegosaurus", "Stegosaurus", "animals", ["animals", "easy"], "one friendly stegosaurus with big back plates beside two simple palm plants, a rock and a plain round sun"],
+  ["dino-triceratops", "Triceratops", "animals", ["animals", "easy"], "one friendly triceratops with a big frill and three horns beside a volcano, two palms and a plain round sun"],
+  ["giraffe-savanna", "Giraffe on the Savanna", "animals", ["animals", "easy"], "one tall giraffe standing beside an acacia tree with a sun, clouds and tall grass"],
   ["deer-forest", "Deer in the Forest", "animals", ["animals", "detailed"], "a young deer with small antlers standing between pine trees with mushrooms and birds"],
   ["sheep-farm", "Sheep on the Farm", "animals", ["animals", "easy"], "a fluffy sheep on a grassy hill with a barn, a fence and a sun"],
   ["cow-barn", "Cow by the Barn", "animals", ["animals", "easy"], "a spotted cow standing by a red barn with a fence, hay bales and a sunny sky"],
@@ -54,23 +57,23 @@ export const PRESETS = [
   ["bicycle-park", "Bicycle in the Park", "vehicles", ["vehicles", "easy"], "a bicycle with a basket of flowers leaning by a tree with a path, a bench and birds"],
   ["helicopter-sky", "Helicopter in the Sky", "vehicles", ["vehicles", "easy"], "a helicopter with spinning rotor blades above hills, clouds and a small landing pad"],
   ["dump-truck-site", "Dump Truck at the Site", "vehicles", ["vehicles", "detailed"], "a dump truck with a full load at a construction site with cones, a crane and a digger"],
-  ["monster-truck", "Monster Truck", "vehicles", ["vehicles", "detailed"], "a monster truck with huge wheels jumping over a ramp with flags, dust clouds and a crowd fence"],
+  ["monster-truck", "Monster Truck", "vehicles", ["vehicles", "detailed"], "a monster truck with four big wheels on a ramp with two flags"],
 
   // --------------------------------------------------------------- nature
-  ["lighthouse-coast", "Lighthouse on the Coast", "nature", ["nature", "detailed"], "a tall lighthouse on rocky cliffs with waves, a beam of light, seagulls and a sailboat"],
+  ["lighthouse-coast", "Lighthouse on the Coast", "nature", ["nature", "easy"], "a striped lighthouse on three big rocks with simple waves, two clouds and seagulls"],
   ["waterfall-jungle", "Waterfall in the Jungle", "nature", ["nature", "detailed"], "a waterfall between rocks with jungle leaves, a parrot, a frog and a pool"],
   ["mountain-lake", "Mountain Lake", "nature", ["nature", "detailed"], "snow-capped mountains reflected in a lake with pine trees, a canoe and clouds"],
   ["beach-island", "Beach Island", "nature", ["nature", "easy"], "a small island with a palm tree, a beach umbrella, shells, a starfish and a sailboat"],
   ["cactus-desert", "Cactus in the Desert", "nature", ["nature", "easy"], "a big cactus with arms in the desert with rocks, a sun, a lizard and a tumbleweed"],
-  ["sunflower-field", "Sunflower Field", "nature", ["nature", "detailed"], "a field of tall sunflowers with a butterfly, a bee, a fence and a bright sun"],
-  ["mushroom-glade", "Mushroom Glade", "nature", ["nature", "easy"], "big spotted mushrooms in a glade with a snail, ferns, a log and a butterfly"],
-  ["rainbow-meadow", "Rainbow Meadow", "nature", ["nature", "easy"], "a big rainbow over a meadow with flowers, a tree, clouds and birds"],
-  ["garden-gate", "Garden Gate", "nature", ["nature", "detailed"], "an arched garden gate with climbing roses, a stone path, a watering can and butterflies"],
+  ["sunflower-field", "Sunflower Field", "nature", ["nature", "detailed"], "one big sunflower with two leaves, a butterfly and the sun"],
+  ["mushroom-glade", "Mushroom Glade", "nature", ["nature", "easy"], "two big spotted mushrooms in a glade with a snail, a butterfly, ferns and stones"],
+  ["rainbow-meadow", "Rainbow Meadow", "nature", ["nature", "easy"], "a big rainbow over a smooth hill with three flowers and one tree"],
+  ["garden-gate", "Garden Gate", "nature", ["nature", "detailed"], "a simple arched garden gate with a stone path, two rose bushes and one butterfly"],
   ["autumn-tree", "Autumn Tree", "nature", ["nature", "detailed"], "a big autumn tree dropping leaves with a swing, a pile of leaves and a squirrel"],
   ["snow-forest", "Snow Forest", "nature", ["nature", "detailed"], "a snowy forest with pine trees, a snowman, animal tracks and falling snowflakes"],
   ["volcano-island", "Volcano Island", "nature", ["nature", "detailed"], "a volcano island with smoke, palm trees, waves, a boat and flying birds"],
   ["pond-lily", "Pond with Lilies", "nature", ["nature", "detailed"], "a quiet pond with lily pads, lotus flowers, a dragonfly, reeds and a frog"],
-  ["windmill-field", "Windmill in the Field", "nature", ["nature", "easy"], "a windmill with four sails in a tulip field with a path, clouds and birds"],
+  ["windmill-field", "Windmill in the Field", "nature", ["nature", "easy"], "a windmill with four sails on a grassy hill, three tulips and two clouds"],
   ["treehouse", "Treehouse", "nature", ["nature", "detailed"], "a wooden treehouse with a ladder, a rope swing, a lantern and a bird nest"],
 
   // ----------------------------------------------------------------- food
@@ -89,10 +92,10 @@ export const PRESETS = [
 
   // --------------------------------------------------- fantasy and space
   ["castle-hill", "Castle on the Hill", "fantasy", ["fantasy", "detailed"], "a fairytale castle with towers, flags, a drawbridge and a moat on a hill"],
-  ["unicorn-meadow", "Unicorn in the Meadow", "fantasy", ["fantasy", "detailed"], "a unicorn with a flowing mane standing in a flower meadow with a rainbow and butterflies"],
+  ["unicorn-meadow", "Unicorn in the Meadow", "fantasy", ["fantasy", "detailed"], "a unicorn standing on a hill with a rainbow arc and two clouds"],
   ["dragon-cave", "Dragon and Treasure", "fantasy", ["fantasy", "detailed"], "a friendly dragon guarding a pile of treasure in a cave with crystals and coins"],
   ["mermaid-lagoon", "Mermaid Lagoon", "fantasy", ["fantasy", "detailed"], "a mermaid with long hair sitting on a rock in a lagoon with shells, fish and a starfish"],
-  ["fairy-garden", "Fairy Garden", "fantasy", ["fantasy", "detailed"], "a little fairy with wings among giant flowers, mushrooms and a tiny house"],
+  ["fairy-garden", "Fairy Garden", "fantasy", ["fantasy", "detailed"], "a little fairy with wings next to one big flower and a mushroom"],
   ["robot-workshop", "Robot Workshop", "fantasy", ["fantasy", "detailed"], "a friendly robot with antennas and gears in a workshop with tools and spare parts"],
   ["wizard-tower", "Wizard Tower", "fantasy", ["fantasy", "detailed"], "a tall crooked wizard tower with a spiral staircase, a magic crystal and flying bats"],
   ["astronaut-moon", "Astronaut on the Moon", "space", ["space", "detailed"], "an astronaut planting a flag on the moon with craters, Earth in the sky and stars"],
@@ -110,7 +113,7 @@ export const PRESETS = [
   ["easter-eggs", "Easter Eggs", "holidays", ["holidays", "detailed"], "decorated Easter eggs with patterns in a basket with a bunny, chicks and flowers"],
   ["heart-balloons", "Heart Balloons", "holidays", ["holidays", "easy"], "a bunch of heart-shaped balloons with ribbons, clouds and a small bird"],
   ["gift-boxes", "Gift Boxes", "holidays", ["holidays", "easy"], "three wrapped gift boxes with bows, ribbons and confetti"],
-  ["fireworks", "Fireworks Night", "holidays", ["holidays", "detailed"], "fireworks bursting over a small town skyline with stars and a moon"],
+  ["fireworks", "Fireworks Night", "holidays", ["holidays", "easy"], "three big fireworks with thick petals bursting over a row of houses with stars and a moon"],
   ["holiday-wreath", "Holiday Wreath", "holidays", ["holidays", "detailed"], "a round holiday wreath with leaves, berries, a bow and a hanging ornament"],
   ["birthday-balloons", "Birthday Balloons", "holidays", ["holidays", "easy"], "a bunch of balloons with a party hat, a cake slice and confetti"],
 
@@ -120,4 +123,17 @@ export const PRESETS = [
   ["mandala-butterflies", "Butterfly Mandala", "mandala", ["mandala", "detailed"], "a circular mandala of butterflies and swirls, perfectly symmetrical"],
   ["stained-glass", "Stained Glass", "mandala", ["mandala", "detailed"], "a stained glass window with geometric panels, a central rose and arched frame"],
   ["doodle-cats", "Doodle Cats", "mandala", ["mandala", "detailed"], "a playful doodle pattern of many cats in different poses filling the page"],
+
+  // ---------------------------------------------------------- simple pages
+  ["simple-sun", "Happy Sun", "nature", ["nature", "easy"], "one big happy round sun with a smiling face and no rays above two rolling hills and a puffy cloud"],
+  ["simple-balloon", "Little Balloon", "misc", ["easy"], "one big striped hot air balloon with a basket above two puffy clouds and a small bird"],
+  ["simple-heart", "Big Heart", "misc", ["easy"], "one big heart with a smiling face, three small hearts and two puffy clouds"],
+  ["simple-star", "Shiny Star", "space", ["space", "easy"], "one big smiling star with a crescent moon, three small stars and two clouds"],
+  ["simple-house", "Cozy House", "misc", ["easy"], "a cozy house with a triangle roof, round door, two round windows and a chimney on a hill with a round tree and the sun"],
+  ["simple-car", "Little Car", "vehicles", ["vehicles", "easy"], "one simple friendly car with big wheels on a straight road with a round tree and a cloud"],
+  ["simple-fish", "Smiley Fish", "animals", ["animals", "easy"], "one big smiling fish with round fins, seaweed and three bubbles on the sea floor"],
+  ["simple-butterfly", "Butterfly Wings", "animals", ["animals", "easy"], "one big butterfly with four round spotted wings above a big flower and two clouds"],
+  ["simple-ice-cream", "Ice Cream Cone", "food", ["food", "easy"], "one big ice cream cone with three scoops and a cherry, a cloud and a round sun"],
+  ["simple-cupcake", "Cupcake", "food", ["food", "easy"], "one big cupcake with frosting and a cherry on a plate with a star and a heart"],
+  ["simple-train", "Toy Train", "vehicles", ["vehicles", "easy"], "one simple steam train with a smoke cloud on two rails beside a round tree"],
 ];

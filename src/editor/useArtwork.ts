@@ -19,8 +19,6 @@ const AUTOSAVE_DELAY_MS = 700;
  */
 export function useArtwork(
   entryId: string,
-  /** Live editor snapshot; falls back to a re-render when not available. */
-  getPreview?: () => string | null,
 ) {
   const [document, setDocument] = useState<DrawingDocument | null>(null);
   const [history, setHistory] = useState<History>({
@@ -33,8 +31,6 @@ export function useArtwork(
   const entryRef = useRef<LibraryEntry | null>(null);
   const documentRef = useRef<DrawingDocument | null>(null);
   const loadedRef = useRef(false);
-  const previewRef = useRef(getPreview);
-  previewRef.current = getPreview;
 
   const { commands, redo } = history;
 
@@ -66,13 +62,14 @@ export function useArtwork(
     const doc = documentRef.current;
     if (!current || !doc) return false;
 
-    // A screenshot of the editor is the truest preview; re-render as fallback.
-    const shot = previewRef.current?.() ?? "";
+    // Rendered from the document, not captured from the canvas, so a zoomed-
+    // in editor still stores a complete preview of the drawing.
+    const thumb = renderThumbnail(doc, commands, 640);
     const updated: LibraryEntry = {
       ...current,
       title,
       commands,
-      thumb: shot || renderThumbnail(doc, commands, 640),
+      thumb: thumb || current.thumb,
       thumbVersion: THUMB_VERSION,
     };
     const ok = saveEntry(updated);

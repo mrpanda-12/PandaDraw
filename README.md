@@ -4,7 +4,9 @@ A coloring and drawing app (Tauri 2 + React 19 + TypeScript + Vite).
 
 ## Templates
 
-100 illustrated coloring pages live in `templates/`. The app downloads the
+114 coloring pages live in `templates/`: 103 illustrated ones (including four
+dinosaur pages) plus 11 extra-simple beginner pages with big shapes and few
+regions. The app downloads the
 catalog from the `master` branch of `github.com/mrpanda-12/PandaDraw`, so the
 folder has to be pushed there for the online catalog to show them; until then
 the app keeps using its bundled starter pages. See `templates/README.md` for

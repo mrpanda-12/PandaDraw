@@ -70,3 +70,26 @@ export function clearOffline(): void {
   for (const entry of index()) removeKey(entryKey(entry.id));
   removeKey(INDEX_KEY);
 }
+
+/**
+ * Free cached template bytes, oldest download first. Cached templates can
+ * always be fetched again, while a saved drawing cannot, so artwork saves use
+ * this to make room. Returns the number of characters freed.
+ */
+export function evictOffline(characters: number): number {
+  if (characters <= 0) return 0;
+  const entries = index();
+  let freed = 0;
+  const kept: IndexEntry[] = [];
+  for (const entry of entries) {
+    if (freed < characters) {
+      removeKey(entryKey(entry.id));
+      freed += entry.sizeBytes;
+    } else {
+      kept.push(entry);
+    }
+  }
+  if (freed > 0) writeJson(INDEX_KEY, kept);
+  return freed;
+}
+

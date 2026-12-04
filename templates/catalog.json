@@ -1,7 +1,172 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T16:41:12.101Z",
+  "generatedAt": "2026-12-04T18:57:19.896Z",
   "templates": [
+    {
+      "id": "dino-stegosaurus",
+      "title": "Stegosaurus",
+      "file": "templates/animals/dino-stegosaurus.pdt",
+      "thumb": "templates/thumbs/dino-stegosaurus.svg",
+      "tags": [
+        "animals",
+        "easy"
+      ],
+      "createdAt": "2026-12-04T20:00:00.000Z",
+      "sizeBytes": 7892
+    },
+    {
+      "id": "dino-trex",
+      "title": "T-Rex Adventure",
+      "file": "templates/animals/dino-trex.pdt",
+      "thumb": "templates/thumbs/dino-trex.svg",
+      "tags": [
+        "animals",
+        "easy"
+      ],
+      "createdAt": "2026-12-04T20:00:00.000Z",
+      "sizeBytes": 9112
+    },
+    {
+      "id": "dino-triceratops",
+      "title": "Triceratops",
+      "file": "templates/animals/dino-triceratops.pdt",
+      "thumb": "templates/thumbs/dino-triceratops.svg",
+      "tags": [
+        "animals",
+        "easy"
+      ],
+      "createdAt": "2026-12-04T20:00:00.000Z",
+      "sizeBytes": 11406
+    },
+    {
+      "id": "simple-sun",
+      "title": "Happy Sun",
+      "file": "templates/nature/simple-sun.pdt",
+      "thumb": "templates/thumbs/simple-sun.svg",
+      "tags": [
+        "nature",
+        "easy"
+      ],
+      "createdAt": "2026-12-04T18:00:00.000Z",
+      "sizeBytes": 3336
+    },
+    {
+      "id": "simple-balloon",
+      "title": "Little Balloon",
+      "file": "templates/misc/simple-balloon.pdt",
+      "thumb": "templates/thumbs/simple-balloon.svg",
+      "tags": [
+        "easy"
+      ],
+      "createdAt": "2026-12-04T17:55:00.000Z",
+      "sizeBytes": 5326
+    },
+    {
+      "id": "simple-heart",
+      "title": "Big Heart",
+      "file": "templates/misc/simple-heart.pdt",
+      "thumb": "templates/thumbs/simple-heart.svg",
+      "tags": [
+        "easy"
+      ],
+      "createdAt": "2026-12-04T17:50:00.000Z",
+      "sizeBytes": 4162
+    },
+    {
+      "id": "simple-star",
+      "title": "Shiny Star",
+      "file": "templates/space/simple-star.pdt",
+      "thumb": "templates/thumbs/simple-star.svg",
+      "tags": [
+        "space",
+        "easy"
+      ],
+      "createdAt": "2026-12-04T17:45:00.000Z",
+      "sizeBytes": 5114
+    },
+    {
+      "id": "simple-house",
+      "title": "Cozy House",
+      "file": "templates/misc/simple-house.pdt",
+      "thumb": "templates/thumbs/simple-house.svg",
+      "tags": [
+        "easy"
+      ],
+      "createdAt": "2026-12-04T17:40:00.000Z",
+      "sizeBytes": 4870
+    },
+    {
+      "id": "simple-car",
+      "title": "Little Car",
+      "file": "templates/vehicles/simple-car.pdt",
+      "thumb": "templates/thumbs/simple-car.svg",
+      "tags": [
+        "vehicles",
+        "easy"
+      ],
+      "createdAt": "2026-12-04T17:35:00.000Z",
+      "sizeBytes": 6847
+    },
+    {
+      "id": "simple-fish",
+      "title": "Smiley Fish",
+      "file": "templates/animals/simple-fish.pdt",
+      "thumb": "templates/thumbs/simple-fish.svg",
+      "tags": [
+        "animals",
+        "easy"
+      ],
+      "createdAt": "2026-12-04T17:30:00.000Z",
+      "sizeBytes": 12179
+    },
+    {
+      "id": "simple-butterfly",
+      "title": "Butterfly Wings",
+      "file": "templates/animals/simple-butterfly.pdt",
+      "thumb": "templates/thumbs/simple-butterfly.svg",
+      "tags": [
+        "animals",
+        "easy"
+      ],
+      "createdAt": "2026-12-04T17:25:00.000Z",
+      "sizeBytes": 5738
+    },
+    {
+      "id": "simple-ice-cream",
+      "title": "Ice Cream Cone",
+      "file": "templates/food/simple-ice-cream.pdt",
+      "thumb": "templates/thumbs/simple-ice-cream.svg",
+      "tags": [
+        "food",
+        "easy"
+      ],
+      "createdAt": "2026-12-04T17:20:00.000Z",
+      "sizeBytes": 5922
+    },
+    {
+      "id": "simple-cupcake",
+      "title": "Cupcake",
+      "file": "templates/food/simple-cupcake.pdt",
+      "thumb": "templates/thumbs/simple-cupcake.svg",
+      "tags": [
+        "food",
+        "easy"
+      ],
+      "createdAt": "2026-12-04T17:15:00.000Z",
+      "sizeBytes": 5942
+    },
+    {
+      "id": "simple-train",
+      "title": "Toy Train",
+      "file": "templates/vehicles/simple-train.pdt",
+      "thumb": "templates/thumbs/simple-train.svg",
+      "tags": [
+        "vehicles",
+        "easy"
+      ],
+      "createdAt": "2026-12-04T17:10:00.000Z",
+      "sizeBytes": 4794
+    },
     {
       "id": "cat-meadow",
       "title": "Cat in the Meadow",
@@ -12,7 +177,7 @@
         "easy"
       ],
       "createdAt": "2026-12-04T12:00:00.000Z",
-      "sizeBytes": 43768
+      "sizeBytes": 9176
     },
     {
       "id": "puppy-park",
@@ -24,7 +189,7 @@
         "easy"
       ],
       "createdAt": "2026-12-04T06:00:00.000Z",
-      "sizeBytes": 15279
+      "sizeBytes": 12024
     },
     {
       "id": "owl-night",
@@ -36,7 +201,7 @@
         "detailed"
       ],
       "createdAt": "2026-12-04T00:00:00.000Z",
-      "sizeBytes": 16394
+      "sizeBytes": 11823
     },
     {
       "id": "fish-reef",
@@ -48,7 +213,7 @@
         "detailed"
       ],
       "createdAt": "2026-12-03T18:00:00.000Z",
-      "sizeBytes": 39580
+      "sizeBytes": 30428
     },
     {
       "id": "whale-ocean",
@@ -60,7 +225,7 @@
         "easy"
       ],
       "createdAt": "2026-12-03T12:00:00.000Z",
-      "sizeBytes": 10506
+      "sizeBytes": 9292
     },
     {
       "id": "bunny-meadow",
@@ -72,7 +237,7 @@
         "easy"
       ],
       "createdAt": "2026-12-03T06:00:00.000Z",
-      "sizeBytes": 55213
+      "sizeBytes": 7747
     },
     {
       "id": "fox-forest",
@@ -84,7 +249,7 @@
         "detailed"
       ],
       "createdAt": "2026-12-03T00:00:00.000Z",
-      "sizeBytes": 52260
+      "sizeBytes": 38123
     },
     {
       "id": "bear-forest",
@@ -96,7 +261,7 @@
         "easy"
       ],
       "createdAt": "2026-12-02T18:00:00.000Z",
-      "sizeBytes": 27173
+      "sizeBytes": 18942
     },
     {
       "id": "panda-bamboo",
@@ -108,7 +273,7 @@
         "easy"
       ],
       "createdAt": "2026-12-02T12:00:00.000Z",
-      "sizeBytes": 23367
+      "sizeBytes": 18247
     },
     {
       "id": "lion-savanna",
@@ -120,7 +285,7 @@
         "detailed"
       ],
       "createdAt": "2026-12-02T06:00:00.000Z",
-      "sizeBytes": 50741
+      "sizeBytes": 35204
     },
     {
       "id": "tiger-jungle",
@@ -132,7 +297,7 @@
         "detailed"
       ],
       "createdAt": "2026-12-02T00:00:00.000Z",
-      "sizeBytes": 46281
+      "sizeBytes": 30592
     },
     {
       "id": "elephant-pond",
@@ -144,7 +309,7 @@
         "detailed"
       ],
       "createdAt": "2026-12-01T18:00:00.000Z",
-      "sizeBytes": 25338
+      "sizeBytes": 19974
     },
     {
       "id": "penguin-ice",
@@ -156,7 +321,7 @@
         "easy"
       ],
       "createdAt": "2026-12-01T12:00:00.000Z",
-      "sizeBytes": 16277
+      "sizeBytes": 9085
     },
     {
       "id": "koala-tree",
@@ -168,7 +333,7 @@
         "easy"
       ],
       "createdAt": "2026-12-01T06:00:00.000Z",
-      "sizeBytes": 16772
+      "sizeBytes": 13826
     },
     {
       "id": "hedgehog-autumn",
@@ -180,7 +345,7 @@
         "detailed"
       ],
       "createdAt": "2026-12-01T00:00:00.000Z",
-      "sizeBytes": 23974
+      "sizeBytes": 18195
     },
     {
       "id": "turtle-reef",
@@ -192,7 +357,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-30T18:00:00.000Z",
-      "sizeBytes": 45496
+      "sizeBytes": 33359
     },
     {
       "id": "octopus-cave",
@@ -204,7 +369,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-30T12:00:00.000Z",
-      "sizeBytes": 34487
+      "sizeBytes": 24086
     },
     {
       "id": "crab-beach",
@@ -216,7 +381,7 @@
         "easy"
       ],
       "createdAt": "2026-11-30T06:00:00.000Z",
-      "sizeBytes": 13616
+      "sizeBytes": 10504
     },
     {
       "id": "snail-garden",
@@ -228,7 +393,7 @@
         "easy"
       ],
       "createdAt": "2026-11-30T00:00:00.000Z",
-      "sizeBytes": 13969
+      "sizeBytes": 9377
     },
     {
       "id": "bee-flowers",
@@ -240,7 +405,7 @@
         "easy"
       ],
       "createdAt": "2026-11-29T18:00:00.000Z",
-      "sizeBytes": 44966
+      "sizeBytes": 10882
     },
     {
       "id": "ladybug-leaf",
@@ -252,7 +417,7 @@
         "easy"
       ],
       "createdAt": "2026-11-29T12:00:00.000Z",
-      "sizeBytes": 17912
+      "sizeBytes": 6040
     },
     {
       "id": "butterfly-garden",
@@ -264,7 +429,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-29T06:00:00.000Z",
-      "sizeBytes": 44864
+      "sizeBytes": 32750
     },
     {
       "id": "dino-volcano",
@@ -276,7 +441,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-29T00:00:00.000Z",
-      "sizeBytes": 23945
+      "sizeBytes": 16884
     },
     {
       "id": "giraffe-savanna",
@@ -288,7 +453,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-28T18:00:00.000Z",
-      "sizeBytes": 42199
+      "sizeBytes": 17070
     },
     {
       "id": "deer-forest",
@@ -300,7 +465,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-28T12:00:00.000Z",
-      "sizeBytes": 31700
+      "sizeBytes": 22099
     },
     {
       "id": "sheep-farm",
@@ -312,7 +477,7 @@
         "easy"
       ],
       "createdAt": "2026-11-28T06:00:00.000Z",
-      "sizeBytes": 16104
+      "sizeBytes": 12569
     },
     {
       "id": "cow-barn",
@@ -324,7 +489,7 @@
         "easy"
       ],
       "createdAt": "2026-11-28T00:00:00.000Z",
-      "sizeBytes": 27946
+      "sizeBytes": 21112
     },
     {
       "id": "pig-puddle",
@@ -336,7 +501,7 @@
         "easy"
       ],
       "createdAt": "2026-11-27T18:00:00.000Z",
-      "sizeBytes": 22589
+      "sizeBytes": 16074
     },
     {
       "id": "frog-pond",
@@ -348,7 +513,7 @@
         "easy"
       ],
       "createdAt": "2026-11-27T12:00:00.000Z",
-      "sizeBytes": 26711
+      "sizeBytes": 19308
     },
     {
       "id": "monkey-vines",
@@ -360,7 +525,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-27T06:00:00.000Z",
-      "sizeBytes": 28689
+      "sizeBytes": 20291
     },
     {
       "id": "car-road",
@@ -372,7 +537,7 @@
         "easy"
       ],
       "createdAt": "2026-11-27T00:00:00.000Z",
-      "sizeBytes": 13003
+      "sizeBytes": 9291
     },
     {
       "id": "race-car",
@@ -384,7 +549,7 @@
         "easy"
       ],
       "createdAt": "2026-11-26T18:00:00.000Z",
-      "sizeBytes": 20574
+      "sizeBytes": 14950
     },
     {
       "id": "fire-truck",
@@ -396,7 +561,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-26T12:00:00.000Z",
-      "sizeBytes": 34869
+      "sizeBytes": 25832
     },
     {
       "id": "school-bus",
@@ -408,7 +573,7 @@
         "easy"
       ],
       "createdAt": "2026-11-26T06:00:00.000Z",
-      "sizeBytes": 24851
+      "sizeBytes": 18400
     },
     {
       "id": "steam-train",
@@ -420,7 +585,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-26T00:00:00.000Z",
-      "sizeBytes": 30637
+      "sizeBytes": 23468
     },
     {
       "id": "airplane-sky",
@@ -432,7 +597,7 @@
         "easy"
       ],
       "createdAt": "2026-11-25T18:00:00.000Z",
-      "sizeBytes": 12517
+      "sizeBytes": 9989
     },
     {
       "id": "hot-air-balloon",
@@ -444,7 +609,7 @@
         "easy"
       ],
       "createdAt": "2026-11-25T12:00:00.000Z",
-      "sizeBytes": 10501
+      "sizeBytes": 8074
     },
     {
       "id": "rocket-space",
@@ -456,7 +621,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-25T06:00:00.000Z",
-      "sizeBytes": 14990
+      "sizeBytes": 10824
     },
     {
       "id": "sailboat-sea",
@@ -468,7 +633,7 @@
         "easy"
       ],
       "createdAt": "2026-11-25T00:00:00.000Z",
-      "sizeBytes": 9879
+      "sizeBytes": 8693
     },
     {
       "id": "submarine-deep",
@@ -480,7 +645,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-24T18:00:00.000Z",
-      "sizeBytes": 21517
+      "sizeBytes": 16889
     },
     {
       "id": "tractor-farm",
@@ -492,7 +657,7 @@
         "easy"
       ],
       "createdAt": "2026-11-24T12:00:00.000Z",
-      "sizeBytes": 35275
+      "sizeBytes": 27495
     },
     {
       "id": "bicycle-park",
@@ -504,7 +669,7 @@
         "easy"
       ],
       "createdAt": "2026-11-24T06:00:00.000Z",
-      "sizeBytes": 29555
+      "sizeBytes": 23801
     },
     {
       "id": "helicopter-sky",
@@ -516,7 +681,7 @@
         "easy"
       ],
       "createdAt": "2026-11-24T00:00:00.000Z",
-      "sizeBytes": 10230
+      "sizeBytes": 7501
     },
     {
       "id": "dump-truck-site",
@@ -528,7 +693,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-23T18:00:00.000Z",
-      "sizeBytes": 26131
+      "sizeBytes": 20650
     },
     {
       "id": "monster-truck",
@@ -540,7 +705,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-23T12:00:00.000Z",
-      "sizeBytes": 46656
+      "sizeBytes": 4335
     },
     {
       "id": "lighthouse-coast",
@@ -552,7 +717,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-23T06:00:00.000Z",
-      "sizeBytes": 12185
+      "sizeBytes": 7546
     },
     {
       "id": "waterfall-jungle",
@@ -564,7 +729,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-23T00:00:00.000Z",
-      "sizeBytes": 53580
+      "sizeBytes": 34337
     },
     {
       "id": "mountain-lake",
@@ -576,7 +741,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-22T18:00:00.000Z",
-      "sizeBytes": 43826
+      "sizeBytes": 31602
     },
     {
       "id": "beach-island",
@@ -588,7 +753,7 @@
         "easy"
       ],
       "createdAt": "2026-11-22T12:00:00.000Z",
-      "sizeBytes": 13558
+      "sizeBytes": 9788
     },
     {
       "id": "cactus-desert",
@@ -600,7 +765,7 @@
         "easy"
       ],
       "createdAt": "2026-11-22T06:00:00.000Z",
-      "sizeBytes": 18587
+      "sizeBytes": 13887
     },
     {
       "id": "sunflower-field",
@@ -612,7 +777,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-22T00:00:00.000Z",
-      "sizeBytes": 57282
+      "sizeBytes": 6698
     },
     {
       "id": "mushroom-glade",
@@ -624,7 +789,7 @@
         "easy"
       ],
       "createdAt": "2026-11-21T18:00:00.000Z",
-      "sizeBytes": 50352
+      "sizeBytes": 15817
     },
     {
       "id": "rainbow-meadow",
@@ -636,7 +801,7 @@
         "easy"
       ],
       "createdAt": "2026-11-21T12:00:00.000Z",
-      "sizeBytes": 55680
+      "sizeBytes": 7846
     },
     {
       "id": "garden-gate",
@@ -648,7 +813,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-21T06:00:00.000Z",
-      "sizeBytes": 72259
+      "sizeBytes": 21497
     },
     {
       "id": "autumn-tree",
@@ -660,7 +825,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-21T00:00:00.000Z",
-      "sizeBytes": 35057
+      "sizeBytes": 28805
     },
     {
       "id": "snow-forest",
@@ -672,7 +837,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-20T18:00:00.000Z",
-      "sizeBytes": 27218
+      "sizeBytes": 20845
     },
     {
       "id": "volcano-island",
@@ -684,7 +849,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-20T12:00:00.000Z",
-      "sizeBytes": 20361
+      "sizeBytes": 15450
     },
     {
       "id": "pond-lily",
@@ -696,7 +861,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-20T06:00:00.000Z",
-      "sizeBytes": 34121
+      "sizeBytes": 26185
     },
     {
       "id": "windmill-field",
@@ -708,7 +873,7 @@
         "easy"
       ],
       "createdAt": "2026-11-20T00:00:00.000Z",
-      "sizeBytes": 64466
+      "sizeBytes": 4818
     },
     {
       "id": "treehouse",
@@ -720,7 +885,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-19T18:00:00.000Z",
-      "sizeBytes": 26602
+      "sizeBytes": 19518
     },
     {
       "id": "birthday-cake",
@@ -732,7 +897,7 @@
         "easy"
       ],
       "createdAt": "2026-11-19T12:00:00.000Z",
-      "sizeBytes": 12962
+      "sizeBytes": 9318
     },
     {
       "id": "cupcake",
@@ -744,7 +909,7 @@
         "easy"
       ],
       "createdAt": "2026-11-19T06:00:00.000Z",
-      "sizeBytes": 6609
+      "sizeBytes": 4841
     },
     {
       "id": "ice-cream-sundae",
@@ -756,7 +921,7 @@
         "easy"
       ],
       "createdAt": "2026-11-19T00:00:00.000Z",
-      "sizeBytes": 8782
+      "sizeBytes": 6279
     },
     {
       "id": "donut",
@@ -768,7 +933,7 @@
         "easy"
       ],
       "createdAt": "2026-11-18T18:00:00.000Z",
-      "sizeBytes": 10228
+      "sizeBytes": 7256
     },
     {
       "id": "pizza",
@@ -780,7 +945,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-18T12:00:00.000Z",
-      "sizeBytes": 25896
+      "sizeBytes": 18242
     },
     {
       "id": "burger",
@@ -792,7 +957,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-18T06:00:00.000Z",
-      "sizeBytes": 18911
+      "sizeBytes": 13027
     },
     {
       "id": "fruit-basket",
@@ -804,7 +969,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-18T00:00:00.000Z",
-      "sizeBytes": 18856
+      "sizeBytes": 13520
     },
     {
       "id": "cookies-milk",
@@ -816,7 +981,7 @@
         "easy"
       ],
       "createdAt": "2026-11-17T18:00:00.000Z",
-      "sizeBytes": 12699
+      "sizeBytes": 9195
     },
     {
       "id": "lollipop",
@@ -828,7 +993,7 @@
         "easy"
       ],
       "createdAt": "2026-11-17T12:00:00.000Z",
-      "sizeBytes": 19559
+      "sizeBytes": 13764
     },
     {
       "id": "watermelon",
@@ -840,7 +1005,7 @@
         "easy"
       ],
       "createdAt": "2026-11-17T06:00:00.000Z",
-      "sizeBytes": 23482
+      "sizeBytes": 18282
     },
     {
       "id": "pancakes",
@@ -852,7 +1017,7 @@
         "easy"
       ],
       "createdAt": "2026-11-17T00:00:00.000Z",
-      "sizeBytes": 11227
+      "sizeBytes": 7524
     },
     {
       "id": "tea-party",
@@ -864,7 +1029,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-16T18:00:00.000Z",
-      "sizeBytes": 22539
+      "sizeBytes": 15820
     },
     {
       "id": "castle-hill",
@@ -876,7 +1041,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-16T12:00:00.000Z",
-      "sizeBytes": 22972
+      "sizeBytes": 16557
     },
     {
       "id": "unicorn-meadow",
@@ -888,7 +1053,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-16T06:00:00.000Z",
-      "sizeBytes": 70076
+      "sizeBytes": 7930
     },
     {
       "id": "dragon-cave",
@@ -900,7 +1065,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-16T00:00:00.000Z",
-      "sizeBytes": 44153
+      "sizeBytes": 31079
     },
     {
       "id": "mermaid-lagoon",
@@ -912,7 +1077,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-15T18:00:00.000Z",
-      "sizeBytes": 25729
+      "sizeBytes": 18549
     },
     {
       "id": "fairy-garden",
@@ -924,7 +1089,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-15T12:00:00.000Z",
-      "sizeBytes": 56491
+      "sizeBytes": 7265
     },
     {
       "id": "robot-workshop",
@@ -936,7 +1101,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-15T06:00:00.000Z",
-      "sizeBytes": 41993
+      "sizeBytes": 32180
     },
     {
       "id": "wizard-tower",
@@ -948,7 +1113,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-15T00:00:00.000Z",
-      "sizeBytes": 14430
+      "sizeBytes": 11420
     },
     {
       "id": "astronaut-moon",
@@ -960,7 +1125,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-14T18:00:00.000Z",
-      "sizeBytes": 20069
+      "sizeBytes": 15124
     },
     {
       "id": "space-station",
@@ -972,7 +1137,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-14T12:00:00.000Z",
-      "sizeBytes": 22356
+      "sizeBytes": 18769
     },
     {
       "id": "treasure-chest",
@@ -984,7 +1149,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-14T06:00:00.000Z",
-      "sizeBytes": 32629
+      "sizeBytes": 24088
     },
     {
       "id": "pirate-ship",
@@ -996,7 +1161,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-14T00:00:00.000Z",
-      "sizeBytes": 20547
+      "sizeBytes": 17486
     },
     {
       "id": "phoenix-sky",
@@ -1008,7 +1173,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-13T18:00:00.000Z",
-      "sizeBytes": 21944
+      "sizeBytes": 15521
     },
     {
       "id": "crystal-cave",
@@ -1020,7 +1185,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-13T12:00:00.000Z",
-      "sizeBytes": 30088
+      "sizeBytes": 21059
     },
     {
       "id": "snowman",
@@ -1032,7 +1197,7 @@
         "easy"
       ],
       "createdAt": "2026-11-13T06:00:00.000Z",
-      "sizeBytes": 13063
+      "sizeBytes": 10329
     },
     {
       "id": "christmas-tree",
@@ -1044,7 +1209,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-13T00:00:00.000Z",
-      "sizeBytes": 11234
+      "sizeBytes": 8481
     },
     {
       "id": "gingerbread-house",
@@ -1056,7 +1221,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-12T18:00:00.000Z",
-      "sizeBytes": 18411
+      "sizeBytes": 13725
     },
     {
       "id": "pumpkin-patch",
@@ -1068,7 +1233,7 @@
         "easy"
       ],
       "createdAt": "2026-11-12T12:00:00.000Z",
-      "sizeBytes": 41451
+      "sizeBytes": 28850
     },
     {
       "id": "easter-eggs",
@@ -1080,7 +1245,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-12T06:00:00.000Z",
-      "sizeBytes": 32688
+      "sizeBytes": 23522
     },
     {
       "id": "heart-balloons",
@@ -1092,7 +1257,7 @@
         "easy"
       ],
       "createdAt": "2026-11-12T00:00:00.000Z",
-      "sizeBytes": 14826
+      "sizeBytes": 11059
     },
     {
       "id": "gift-boxes",
@@ -1104,7 +1269,7 @@
         "easy"
       ],
       "createdAt": "2026-11-11T18:00:00.000Z",
-      "sizeBytes": 10441
+      "sizeBytes": 8227
     },
     {
       "id": "fireworks",
@@ -1116,7 +1281,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-11T12:00:00.000Z",
-      "sizeBytes": 21289
+      "sizeBytes": 12773
     },
     {
       "id": "holiday-wreath",
@@ -1128,7 +1293,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-11T06:00:00.000Z",
-      "sizeBytes": 32582
+      "sizeBytes": 22187
     },
     {
       "id": "birthday-balloons",
@@ -1140,7 +1305,7 @@
         "easy"
       ],
       "createdAt": "2026-11-11T00:00:00.000Z",
-      "sizeBytes": 9020
+      "sizeBytes": 6643
     },
     {
       "id": "mandala-flowers",
@@ -1152,7 +1317,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-10T18:00:00.000Z",
-      "sizeBytes": 41347
+      "sizeBytes": 27314
     },
     {
       "id": "mandala-stars",
@@ -1164,7 +1329,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-10T12:00:00.000Z",
-      "sizeBytes": 37712
+      "sizeBytes": 27085
     },
     {
       "id": "mandala-butterflies",
@@ -1176,7 +1341,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-10T06:00:00.000Z",
-      "sizeBytes": 72300
+      "sizeBytes": 47731
     },
     {
       "id": "stained-glass",
@@ -1188,7 +1353,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-10T00:00:00.000Z",
-      "sizeBytes": 11282
+      "sizeBytes": 8248
     },
     {
       "id": "doodle-cats",
@@ -1200,7 +1365,7 @@
         "detailed"
       ],
       "createdAt": "2026-11-09T18:00:00.000Z",
-      "sizeBytes": 18550
+      "sizeBytes": 13426
     }
   ]
 }

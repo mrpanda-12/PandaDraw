@@ -40,13 +40,16 @@ solid shape (even-odd fill, so enclosed areas stay open), and the bucket can
 still recolor it by tapping. Prefer plain stroked outlines for hand-written
 templates.
 
-## The 100 presets
+## The presets
 
-`templates/sources/<id>/` holds 100 illustrated coloring pages. They were
+`templates/sources/<id>/` holds 103 illustrated coloring pages (four of them
+dinosaurs) plus 11 extra-simple `simple-*` pages for beginners. Both kinds are
 produced from generated line art and vectorized with
 `scripts/trace-template.py`; `scripts/presets/presets.data.mjs` lists the id,
 title, category, tags and scene prompt for each one, and
-`scripts/presets/images.json` maps the ids to the source images.
+`scripts/presets/images.json` maps the ids to the source images. The `simple-*`
+pages use deliberately plain scenes: big shapes, thick lines and a handful of
+regions each, so nothing is too fiddly for a toddler.
 
 Regenerating the vector documents needs Python 3 with OpenCV and NumPy:
 
@@ -57,9 +60,12 @@ npm run catalog   # rebuild .pdt files, previews and catalog.json
 ```
 
 Tracing turns white areas into fill regions (largest first) and ink into filled
-outlines, so closed lines stay closed for the bucket. Region counts are capped
-at 380 to stay inside the app's 400-region limit; the smallest specks are
-dropped.
+outlines, so closed lines stay closed for the bucket. Line art often leaves a
+tiny gap where a shape should close, which would merge that shape into the sky
+and make a bucket tap flood the page; the tracer erodes each page-edge region,
+grows the pieces back to their nearest seed and adds each cut-off shape as its
+own region on top of the background. Region counts are capped at 380 to stay
+inside the app's 400-region limit; the smallest specks are dropped.
 
 ## Adding a template
 

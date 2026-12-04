@@ -18,6 +18,14 @@ WIDTH, HEIGHT = 1200, 800
 MIN_REGION_AREA = 55.0
 MIN_INK_AREA = 14.0
 
+# Large solid black areas (a penguin's back, a panda's arms) are pre-coloured
+# pages, which is useless for a coloring app. They are hollowed out into a bold
+# outline with white inside. Small black details (eyes, pupils, noses) are left
+# alone: their cores are far smaller than this.
+HOLLOW_MIN_AREA = 8000
+HOLLOW_MIN_RADIUS = 22.0
+HOLLOW_RIM = 12.0
+
 
 def fmt(value):
     return f"{value:.1f}".rstrip("0").rstrip(".")
@@ -37,19 +45,89 @@ def simplify(contour, epsilon):
     return [tuple(point[0]) for point in approx]
 
 
-def chaikin(points, iterations=1):
-    """Corner cutting: rounds the pixel staircase without inflating points much."""
-    result = list(points)
-    for _ in range(iterations):
-        smoothed = []
-        count = len(result)
-        for index in range(count):
-            x0, y0 = result[index]
-            x1, y1 = result[(index + 1) % count]
-            smoothed.append((x0 * 0.75 + x1 * 0.25, y0 * 0.75 + y1 * 0.25))
-            smoothed.append((x0 * 0.25 + x1 * 0.75, y0 * 0.25 + y1 * 0.75))
-        result = smoothed
-    return result
+def hollow_solid_ink(ink):
+    """Replace thick black fills with a bold outline and a white interior."""
+    dist = cv2.distanceTransform((ink > 0).astype(np.uint8), cv2.DIST_L2, 5)
+    core = (dist > HOLLOW_RIM).astype(np.uint8)
+    count, labels, stats, _ = cv2.connectedComponentsWithStats(core, 8)
+    hollowed = 0
+    for index in range(1, count):
+        if stats[index, cv2.CC_STAT_AREA] < HOLLOW_MIN_AREA:
+            continue
+        if float(dist[labels == index].max()) < HOLLOW_MIN_RADIUS:
+            continue
+        ink[labels == index] = 0
+        hollowed += 1
+    return hollowed
+
+
+def pocket_regions(paper):
+    """Find leaked shapes that should be their own fillable region.
+
+    Line art often leaves a tiny gap where a contour should close (a trunk
+    meeting the ground, a belly meeting a body). The white inside then joins
+    the sky into one region, so tapping it floods the whole page and the shape
+    can never be coloured.
+
+    Only paper areas that reach the page edge (sky, ground) are inspected.
+    Eroding one separates the peninsulas hanging off it; growing every piece
+    back to its nearest seed gives each leaked shape a region cut at the gap,
+    where the line is already broken. The original region is kept and these are
+    added on top of it, so a bug here can never lose a fillable area.
+    """
+    count, labels, stats, _ = cv2.connectedComponentsWithStats(paper, 8)
+    if count <= 1:
+        return []
+
+    pockets = []
+    kernel = np.ones((21, 21), np.uint8)
+    for component in range(1, count):
+        if stats[component, cv2.CC_STAT_AREA] < 4000:
+            continue
+        mask = (labels == component).astype(np.uint8)
+        seeds = cv2.erode(mask, kernel)
+        seed_count, seed_labels, seed_stats, _ = cv2.connectedComponentsWithStats(
+            seeds, 8
+        )
+        kept = [
+            index
+            for index in range(1, seed_count)
+            if seed_stats[index, cv2.CC_STAT_AREA] >= 800
+        ]
+        if len(kept) <= 1:
+            continue
+
+        border = []
+        inner = []
+        for index in kept:
+            ys, xs = np.nonzero(seed_labels == index)
+            on_border = (
+                xs.min() == 0
+                or ys.min() == 0
+                or xs.max() == WIDTH - 1
+                or ys.max() == HEIGHT - 1
+            )
+            (border if on_border else inner).append(index)
+        if not border or not inner:
+            continue
+
+        seed_mask = np.zeros_like(mask)
+        for index in kept:
+            seed_mask[seed_labels == index] = 1
+        _, distance_labels = cv2.distanceTransformWithLabels(
+            (seed_mask == 0).astype(np.uint8) * 255,
+            cv2.DIST_L2,
+            5,
+            labelType=cv2.DIST_LABEL_CCOMP,
+        )
+        lookup = np.zeros(int(distance_labels.max()) + 1, np.int32)
+        for index in kept:
+            ys, xs = np.nonzero(seed_labels == index)
+            lookup[distance_labels[ys[0], xs[0]]] = index
+        basins = lookup[distance_labels] * mask
+        for index in inner:
+            pockets.append((basins == index).astype(np.uint8))
+    return pockets
 
 
 def crop_frame(image):
@@ -103,6 +181,7 @@ def trace(image_path, epsilon):
     # Ink = dark pixels. Closing bridges one-pixel gaps so regions stay sealed.
     ink = (gray < 150).astype(np.uint8) * 255
     ink = cv2.morphologyEx(ink, cv2.MORPH_CLOSE, np.ones((3, 3), np.uint8))
+    hollowed = hollow_solid_ink(ink)
     paper = cv2.bitwise_not(ink)
 
     # --- fill regions: every white connected area -------------------------
@@ -117,14 +196,35 @@ def trace(image_path, epsilon):
         area = abs(cv2.contourArea(contour))
         if area < MIN_REGION_AREA:
             continue
+        # No corner cutting here: smoothing pulls the region inside the ink and
+        # leaves a white ring around every filled shape. The outline covers the
+        # pixel staircase anyway.
         points = simplify(contour, epsilon)
         if len(points) < 3:
             continue
-        # Smoothing a near-rectangular contour (page-sized areas, simple boxes)
-        # would chamfer its corners, so only round shapes with enough points.
-        if len(points) > 8 and area < WIDTH * HEIGHT * 0.25:
-            points = chaikin(points, 1)
         regions.append({"area": area, "path": polygon_path(points)})
+
+    # Leaked shapes get their own small regions *on top of* the background they
+    # were merged with. Painting/hit-testing order is by region order (largest
+    # first), so the background stays intact and the pocket still wins a tap.
+    pockets = pocket_regions(paper)
+    for mask in pockets:
+        piece_contours, _ = cv2.findContours(
+            mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE
+        )
+        path_parts = []
+        piece_area = 0.0
+        for piece in piece_contours:
+            area = abs(cv2.contourArea(piece))
+            if area < MIN_REGION_AREA:
+                continue
+            points = simplify(piece, epsilon)
+            if len(points) >= 3:
+                path_parts.append(polygon_path(points))
+                piece_area += area
+        if path_parts:
+            regions.append({"area": piece_area, "path": " ".join(path_parts)})
+    pocket_count = len(pockets)
 
     # Largest first: containers are painted before anything nested inside them.
     regions.sort(key=lambda item: item["area"], reverse=True)
@@ -174,6 +274,8 @@ def trace(image_path, epsilon):
         "stats": {
             "regions": len(regions),
             "outlines": len(outlines),
+            "hollowed": hollowed,
+            "pockets": pocket_count,
             "pathChars": sum(len(item["path"]) for item in regions)
             + sum(len(item["path"]) for item in outlines),
         },

@@ -1,3 +1,4 @@
+import { evictOffline } from "../catalog/offline";
 import { parseDocumentXml } from "../format/parse";
 import { documentToXml } from "../format/serialize";
 import type { DrawingDocument, PaintCommand } from "../format/types";
@@ -36,6 +37,32 @@ function write(entries: LibraryEntry[]): boolean {
   return writeJson(LIBRARY_KEY, entries);
 }
 
+/** Room one entry needs, in JS string characters (localStorage stores UTF-16). */
+function entryChars(entry: LibraryEntry): number {
+  return (
+    entry.documentXml.length +
+    (entry.thumb?.length ?? 0) +
+    JSON.stringify(entry.commands).length +
+    4096
+  );
+}
+
+/**
+ * Save the library, making room when storage is full. The offline template
+ * cache is downloaded again on demand, so it gives way long before a drawing
+ * is lost; without this, a full catalog cache made every new drawing vanish.
+ */
+function writeWithRoom(entries: LibraryEntry[]): boolean {
+  if (write(entries)) return true;
+  const needed = entries.reduce(
+    (total, entry) => total + entryChars(entry),
+    0,
+  );
+  if (evictOffline(needed) > 0 && write(entries)) return true;
+  if (evictOffline(Number.POSITIVE_INFINITY) > 0 && write(entries)) return true;
+  return false;
+}
+
 export function listLibrary(): LibraryEntry[] {
   return read().sort((a, b) => b.updatedAt - a.updatedAt);
 }
@@ -54,7 +81,7 @@ export function newEntryId(): string {
 export function createEntry(
   document: DrawingDocument,
   options: { title?: string; templateId?: string } = {},
-): LibraryEntry {
+): LibraryEntry | null {
   const now = Date.now();
   const entry: LibraryEntry = {
     id: newEntryId(),
@@ -69,8 +96,7 @@ export function createEntry(
   };
   const entries = read();
   entries.push(entry);
-  write(entries.slice(-MAX_ENTRIES));
-  return entry;
+  return writeWithRoom(entries.slice(-MAX_ENTRIES)) ? entry : null;
 }
 
 export function saveEntry(entry: LibraryEntry): boolean {
@@ -82,7 +108,7 @@ export function saveEntry(entry: LibraryEntry): boolean {
   } else {
     entries[index] = next;
   }
-  return write(entries);
+  return writeWithRoom(entries);
 }
 
 export function deleteEntry(id: string): void {

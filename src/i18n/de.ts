@@ -49,6 +49,7 @@ export const de: Messages = {
   "browse.downloading": "Wird geladen…",
   "browse.availableOffline": "Offline verfügbar",
   "browse.downloadFailed": "Download fehlgeschlagen",
+  "browse.storageFull": "Speicher voll — lösche ein Bild, um Platz zu schaffen.",
 
   "editor.pen": "Stift",
   "editor.eraser": "Radierer",

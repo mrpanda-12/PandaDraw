@@ -107,6 +107,10 @@ export function BrowseScreen() {
         title: localizedTitle(template, language),
         templateId: template.id,
       });
+      if (!entry) {
+        setToast(t("browse.storageFull"));
+        return;
+      }
       navigate({ name: "editor", id: entry.id });
     } catch {
       setToast(t("browse.downloadFailed"));

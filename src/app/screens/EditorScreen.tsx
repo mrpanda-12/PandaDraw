@@ -69,8 +69,7 @@ function normalizeHex(value: string): string | null {
 export function EditorScreen({ id }: { id: string }) {
   const t = useT();
   const settings = useSettings();
-  const snapshotRef = useRef<(() => string | null) | null>(null);
-  const artwork = useArtwork(id, () => snapshotRef.current?.() ?? null);
+  const artwork = useArtwork(id);
   const [tool, setTool] = useState<Tool>("pen");
   const [color, setColor] = useState(PALETTE[1]);
   const [hexDraft, setHexDraft] = useState(PALETTE[1]);
@@ -205,7 +204,6 @@ export function EditorScreen({ id }: { id: string }) {
             size={size}
             onCommit={artwork.commit}
             onLockedRegion={() => setToast(t("editor.lockedRegion"))}
-            snapshotRef={snapshotRef}
             onPickColor={(picked) => {
               setColor(picked);
               setPattern(null);

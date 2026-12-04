@@ -59,10 +59,21 @@ export function fillRegion(
 ): boolean {
   const region = document.regions.find((item) => item.id === regionId);
   if (!region) return false;
+  const path = cachedPath(region.path);
   ctx.save();
   ctx.globalCompositeOperation = "source-over";
   ctx.fillStyle = paintStyle(ctx, paint);
-  ctx.fill(cachedPath(region.path));
+  ctx.fill(path);
+  // Regions stop exactly at the ink edge, and contour simplification leaves a
+  // hairline of paper there. Stroking the same paint with a small width tucks
+  // it under the line, which is drawn above the paint anyway. Paper-coloured
+  // fills skip this so they cannot nibble at a neighbour's paint.
+  if (!(paint.kind === "solid" && paint.color === document.background)) {
+    ctx.strokeStyle = ctx.fillStyle;
+    ctx.lineWidth = 6;
+    ctx.lineJoin = "round";
+    ctx.stroke(path);
+  }
   ctx.restore();
   return true;
 }

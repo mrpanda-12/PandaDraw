@@ -47,6 +47,7 @@ export const en = {
   "browse.downloading": "Downloading…",
   "browse.availableOffline": "Available offline",
   "browse.downloadFailed": "Download failed",
+  "browse.storageFull": "Device storage is full — delete a drawing to make room.",
 
   "editor.pen": "Pen",
   "editor.eraser": "Eraser",
