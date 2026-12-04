@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T18:57:19.896Z",
+  "generatedAt": "2026-12-04T19:14:37.039Z",
   "templates": [
     {
       "id": "dino-stegosaurus",
@@ -12,7 +12,7 @@
         "easy"
       ],
       "createdAt": "2026-12-04T20:00:00.000Z",
-      "sizeBytes": 7892
+      "sizeBytes": 6137
     },
     {
       "id": "dino-trex",
@@ -24,7 +24,7 @@
         "easy"
       ],
       "createdAt": "2026-12-04T20:00:00.000Z",
-      "sizeBytes": 9112
+      "sizeBytes": 7360
     },
     {
       "id": "dino-triceratops",

@@ -126,27 +126,38 @@ function paintColors(paint: FillPaint): string[] {
     : [paint.colors[0], paint.colors[1]];
 }
 
-type FillRecord = { paint: FillPaint; index: number };
+/**
+ * Every fill of a region, plus the paint that region showed just before it.
+ * `before` is what lets a scribble in the area's own colour be recognized
+ * even after the area has been recoloured more than once.
+ */
+type FillEvent = { paint: FillPaint; before: FillPaint; index: number };
 
 /**
- * When a fill comes after a pen stroke of the same colour, the fill wins:
- * the stroke is clipped out inside that filled region so the area reads as one
- * clean colour/pattern instead of keeping the old stroke on top of it.
- * Returns a clip path (canvas minus those regions) or null when nothing hides.
+ * When a fill comes after a pen stroke, the fill wins inside that region so
+ * the area reads as one clean colour/pattern. A stroke is swallowed when any
+ * later fill of that region either paints the stroke's own colour, or lands on
+ * a region that already showed the stroke's colour (a scribble in the area's
+ * own colour disappears under the new paint and never comes back on the next
+ * recolour). Returns a clip path (canvas minus those regions) or null.
  */
 function fillOverStrokeClip(
   document: DrawingDocument,
-  fills: Map<string, FillRecord>,
+  fills: Map<string, FillEvent[]>,
   colors: string[],
   strokeIndex: number,
 ): Path2D | null {
   const targets = new Set(colors.map(normalizeColor));
+  const matches = (paint: FillPaint) =>
+    paintColors(paint).some((value) => targets.has(normalizeColor(value)));
   const regions: Path2D[] = [];
-  for (const [regionId, fill] of fills) {
-    if (fill.index <= strokeIndex) continue;
-    if (!paintColors(fill.paint).some((value) => targets.has(normalizeColor(value)))) {
-      continue;
-    }
+  for (const [regionId, events] of fills) {
+    const hidden = events.some(
+      (event) =>
+        event.index > strokeIndex &&
+        (matches(event.paint) || matches(event.before)),
+    );
+    if (!hidden) continue;
     const region = document.regions.find((item) => item.id === regionId);
     if (region) regions.push(cachedPath(region.path));
   }
@@ -302,16 +313,28 @@ export function replayCommands(
     fillRegion(ctx, document, region.id, paint);
   }
 
-  // A fill issued after a pen stroke of the same colour may swallow that
-  // stroke, so an area refilled with its own colour looks uniform.
-  const fillRecords = new Map<string, FillRecord>();
-  let paperRecord: FillRecord | null = null;
+  // A fill issued after a pen stroke may swallow that stroke, so an area
+  // refilled with its own colour looks uniform and stays uniform on the next
+  // recolour. Record every fill with the paint its region showed before it.
+  const fillEvents = new Map<string, FillEvent[]>();
+  let paperRecord: { paint: FillPaint; index: number } | null = null;
+  let paperSoFar: FillPaint = { kind: "solid", color: document.background };
+  const regionSoFar = new Map<string, FillPaint>();
   commands.forEach((command, index) => {
-    if (command.kind === "fill") {
-      fillRecords.set(command.regionId, { paint: command.paint, index });
-    } else if (command.kind === "canvasFill") {
+    if (command.kind === "canvasFill") {
       paperRecord = { paint: command.paint, index };
+      paperSoFar = command.paint;
+      return;
     }
+    if (command.kind !== "fill") return;
+    const events = fillEvents.get(command.regionId) ?? [];
+    events.push({
+      paint: command.paint,
+      before: regionSoFar.get(command.regionId) ?? paperSoFar,
+      index,
+    });
+    fillEvents.set(command.regionId, events);
+    regionSoFar.set(command.regionId, command.paint);
   });
 
   // Strokes and erases stay chronological and above the fills.
@@ -336,7 +359,7 @@ export function replayCommands(
     }
     const clip = fillOverStrokeClip(
       document,
-      fillRecords,
+      fillEvents,
       strokeColors,
       index,
     );
