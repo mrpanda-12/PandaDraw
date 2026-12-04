@@ -70,8 +70,11 @@ export const de: Messages = {
   "export.title": "Bild exportieren",
   "export.format": "Format",
   "export.save": "Bild speichern",
-  "export.hint": "Wird als PNG oder JPEG gespeichert. Auf Android kannst du das Bild auch gedrückt halten.",
-  "export.blocked": "Der Download wurde blockiert — halte das Bild gedrückt, um es zu speichern.",
+  "export.hint": "Wähle PNG oder JPEG und speichere das Bild auf deinem Gerät.",
+  "export.saved": "Im Download-Ordner gespeichert.",
+  "export.savedGallery": "In deiner Galerie gespeichert.",
+  "export.savedTo": "Gespeichert unter {path}",
+  "export.failed": "Das Bild konnte nicht gespeichert werden. Bitte versuche es noch einmal.",
 
   "settings.title": "Einstellungen",
   "settings.downloads": "Offline-Vorlagen",

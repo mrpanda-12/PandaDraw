@@ -120,10 +120,17 @@ p {
   color: var(--accent);
 }
 
+.brand {
+  min-width: 0;
+}
+
 .brand-name {
   font-weight: 650;
   font-size: 0.95rem;
   letter-spacing: -0.01em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .tabs {
@@ -601,7 +608,9 @@ p {
   z-index: 1;
   width: min(860px, 100%);
   max-height: calc(100dvh - 32px);
-  overflow: hidden;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: 14px;
@@ -649,10 +658,16 @@ p {
 }
 
 .sheet-actions {
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
   margin-top: auto;
   display: flex;
   gap: 8px;
   flex-wrap: wrap;
+  padding-top: 8px;
+  padding-bottom: 2px;
+  background: var(--surface);
 }
 
 /* ---------- Export ---------- */
@@ -701,7 +716,7 @@ p {
 
 .export-preview img {
   max-width: 100%;
-  max-height: 46dvh;
+  max-height: min(40dvh, 340px);
   object-fit: contain;
   border-radius: 6px;
 }
@@ -709,10 +724,36 @@ p {
 .export-hint {
   margin: 0;
   font-size: 0.78rem;
+  /* Saved paths can be long and have no spaces. */
+  overflow-wrap: anywhere;
 }
 
 .export-blocked {
   color: #e02424;
+}
+
+.export-saved {
+  color: #10894f;
+}
+
+/* Short landscape phones: keep the sheet's buttons inside the viewport. */
+@media (max-height: 520px) {
+  .export-sheet {
+    gap: 9px;
+    padding: 12px;
+  }
+
+  .export-preview {
+    padding: 5px;
+  }
+
+  .export-preview img {
+    max-height: 28dvh;
+  }
+
+  .preview-media {
+    min-height: 150px;
+  }
 }
 
 @media (max-width: 720px) {
@@ -893,7 +934,14 @@ p {
   font-size: 0.72rem;
   color: var(--muted);
   min-width: 60px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
   text-align: right;
+}
+
+.editor-actions {
+  flex-shrink: 0;
 }
 
 .save-error,
@@ -1097,6 +1145,37 @@ p {
 
 .child-mode .editor-bar {
   height: 60px;
+}
+
+.child-mode .sheet-actions .btn-primary,
+.child-mode .sheet-actions .btn-ghost {
+  padding: 12px 20px;
+  font-size: 1rem;
+}
+
+.child-mode .export-preview img {
+  max-height: min(34dvh, 300px);
+}
+
+/* Big buttons need the whole bar; the title is more useful than the badge. */
+@media (max-width: 560px) {
+  .child-mode .save-status {
+    display: none;
+  }
+}
+
+/* Short landscape phones: trim the rail chrome so the colors stay reachable
+   while the touch targets keep their size. */
+@media (max-height: 460px) {
+  .child-mode .tool-rail {
+    gap: 12px;
+    padding: 10px;
+  }
+
+  .child-mode .tool-button {
+    padding: 10px 8px;
+    gap: 8px;
+  }
 }
 
 .child-mode .title-input {

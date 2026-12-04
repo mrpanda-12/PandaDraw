@@ -20,7 +20,8 @@
     "@tauri-apps/plugin-opener": "^2",
     "fflate": "^0.8.3",
     "react": "^19.1.0",
-    "react-dom": "^19.1.0"
+    "react-dom": "^19.1.0",
+    "tauri-plugin-android-fs-api": "30.2.0"
   },
   "devDependencies": {
     "@tauri-apps/cli": "^2",

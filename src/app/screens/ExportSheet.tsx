@@ -2,11 +2,12 @@ import { useEffect, useState } from "react";
 import type { DrawingDocument, PaintCommand } from "../../format/types";
 import { useT } from "../../i18n";
 import {
-  downloadImage,
   exportFileName,
   exportImageSize,
   renderExportImage,
+  saveImage,
   type ExportFormat,
+  type SaveResult,
 } from "../../render/export";
 
 type Props = {
@@ -25,7 +26,8 @@ export function ExportSheet({ document, commands, title, onClose }: Props) {
   const t = useT();
   const [format, setFormat] = useState<ExportFormat>("png");
   const [preview, setPreview] = useState("");
-  const [blocked, setBlocked] = useState(false);
+  const [saving, setSaving] = useState(false);
+  const [saveState, setSaveState] = useState<SaveResult | null>(null);
 
   useEffect(() => {
     setPreview(renderExportImage(document, commands, format));
@@ -33,9 +35,24 @@ export function ExportSheet({ document, commands, title, onClose }: Props) {
 
   const size = exportImageSize(document);
 
-  const save = () => {
-    setBlocked(!downloadImage(preview, exportFileName(title, format)));
+  const save = async () => {
+    if (!preview || saving) return;
+    setSaving(true);
+    setSaveState(null);
+    setSaveState(await saveImage(preview, exportFileName(title, format)));
+    setSaving(false);
   };
+
+  const statusText =
+    saveState === null
+      ? t("export.hint")
+      : saveState.status === "failed"
+        ? t("export.failed")
+        : saveState.path
+          ? t("export.savedTo", { path: saveState.path })
+          : saveState.destination === "gallery"
+            ? t("export.savedGallery")
+            : t("export.saved");
 
   return (
     <div className="overlay" role="dialog" aria-modal="true">
@@ -72,7 +89,7 @@ export function ExportSheet({ document, commands, title, onClose }: Props) {
               className={`chip ${format === value ? "chip-active" : ""}`}
               onClick={() => {
                 setFormat(value);
-                setBlocked(false);
+                setSaveState(null);
               }}
             >
               {label}
@@ -91,18 +108,27 @@ export function ExportSheet({ document, commands, title, onClose }: Props) {
           )}
         </div>
 
-        <p className={`muted export-hint ${blocked ? "export-blocked" : ""}`}>
-          {blocked ? t("export.blocked") : t("export.hint")}
+        <p
+          className={`muted export-hint ${
+            saveState === null
+              ? ""
+              : saveState.status === "failed"
+                ? "export-blocked"
+                : "export-saved"
+          }`}
+          role="status"
+        >
+          {statusText}
         </p>
 
         <div className="sheet-actions">
           <button
             type="button"
             className="btn-primary"
-            disabled={!preview}
-            onClick={save}
+            disabled={!preview || saving}
+            onClick={() => void save()}
           >
-            {t("export.save")}
+            {saving ? t("common.saving") : t("export.save")}
           </button>
           <button type="button" className="btn-ghost" onClick={onClose}>
             {t("common.close")}

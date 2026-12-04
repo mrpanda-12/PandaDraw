@@ -68,8 +68,11 @@ export const en = {
   "export.title": "Export image",
   "export.format": "Format",
   "export.save": "Save image",
-  "export.hint": "Saved as PNG or JPEG. On Android you can also press and hold the image to save it.",
-  "export.blocked": "The download was blocked — press and hold the image to save it.",
+  "export.hint": "Pick PNG or JPEG, then save the image to your device.",
+  "export.saved": "Saved to your Downloads folder.",
+  "export.savedGallery": "Saved to your gallery.",
+  "export.savedTo": "Saved to {path}",
+  "export.failed": "Couldn't save the image. Please try again.",
 
   "settings.title": "Settings",
   "settings.downloads": "Offline templates",
