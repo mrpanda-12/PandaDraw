@@ -1,0 +1,201 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-04T14:34:00.011Z",
+  "templates": [
+    {
+      "id": "flower-pot",
+      "title": "Flower Pot",
+      "titleDe": "Blumentopf",
+      "file": "templates/nature/flower-pot.pdt",
+      "thumb": "templates/thumbs/flower-pot.svg",
+      "tags": [
+        "nature",
+        "easy"
+      ],
+      "createdAt": "2026-12-04T14:00:00.000Z",
+      "sizeBytes": 2111
+    },
+    {
+      "id": "rescue-pup",
+      "title": "Rescue Pup",
+      "titleDe": "Rettungswelpe",
+      "file": "templates/animals/rescue-pup.pdt",
+      "thumb": "templates/thumbs/rescue-pup.svg",
+      "tags": [
+        "animals",
+        "detailed"
+      ],
+      "createdAt": "2026-12-04T13:00:00.000Z",
+      "sizeBytes": 815
+    },
+    {
+      "id": "daisy-flower",
+      "title": "Daisy",
+      "titleDe": "Gänseblümchen",
+      "file": "templates/nature/daisy-flower.pdt",
+      "thumb": "templates/thumbs/daisy-flower.svg",
+      "tags": [
+        "nature",
+        "easy"
+      ],
+      "createdAt": "2026-12-04T11:00:00.000Z",
+      "sizeBytes": 966
+    },
+    {
+      "id": "beach-ball",
+      "title": "Beach Ball",
+      "titleDe": "Strandball",
+      "file": "templates/misc/beach-ball.pdt",
+      "thumb": "templates/thumbs/beach-ball.svg",
+      "tags": [
+        "easy"
+      ],
+      "createdAt": "2026-12-04T09:15:00.000Z",
+      "sizeBytes": 482
+    },
+    {
+      "id": "panda-face",
+      "title": "Panda Face",
+      "titleDe": "Panda-Gesicht",
+      "file": "templates/animals/panda-face.pdt",
+      "thumb": "templates/thumbs/panda-face.svg",
+      "tags": [
+        "animals",
+        "easy"
+      ],
+      "createdAt": "2026-12-04T08:30:00.000Z",
+      "sizeBytes": 587
+    },
+    {
+      "id": "puppy",
+      "title": "Puppy",
+      "titleDe": "Welpe",
+      "file": "templates/animals/puppy.pdt",
+      "thumb": "templates/thumbs/puppy.svg",
+      "tags": [
+        "animals",
+        "easy"
+      ],
+      "createdAt": "2026-12-03T20:00:00.000Z",
+      "sizeBytes": 615
+    },
+    {
+      "id": "ice-cream",
+      "title": "Ice Cream",
+      "titleDe": "Eiscreme",
+      "file": "templates/food/ice-cream.pdt",
+      "thumb": "templates/thumbs/ice-cream.svg",
+      "tags": [
+        "food",
+        "easy"
+      ],
+      "createdAt": "2026-12-03T17:10:00.000Z",
+      "sizeBytes": 505
+    },
+    {
+      "id": "tulip-pot",
+      "title": "Tulip Pot",
+      "titleDe": "Tulpentopf",
+      "file": "templates/nature/tulip-pot.pdt",
+      "thumb": "templates/thumbs/tulip-pot.svg",
+      "tags": [
+        "nature",
+        "easy"
+      ],
+      "createdAt": "2026-12-03T10:30:00.000Z",
+      "sizeBytes": 832
+    },
+    {
+      "id": "rainbow-cloud",
+      "title": "Rainbow",
+      "titleDe": "Regenbogen",
+      "file": "templates/nature/rainbow-cloud.pdt",
+      "thumb": "templates/thumbs/rainbow-cloud.svg",
+      "tags": [
+        "nature",
+        "easy"
+      ],
+      "createdAt": "2026-12-02T16:30:00.000Z",
+      "sizeBytes": 664
+    },
+    {
+      "id": "airplane",
+      "title": "Airplane",
+      "titleDe": "Flugzeug",
+      "file": "templates/vehicles/airplane.pdt",
+      "thumb": "templates/thumbs/airplane.svg",
+      "tags": [
+        "vehicles",
+        "detailed"
+      ],
+      "createdAt": "2026-12-02T10:05:00.000Z",
+      "sizeBytes": 750
+    },
+    {
+      "id": "butterfly",
+      "title": "Butterfly",
+      "titleDe": "Schmetterling",
+      "file": "templates/nature/butterfly.pdt",
+      "thumb": "templates/thumbs/butterfly.svg",
+      "tags": [
+        "nature",
+        "detailed"
+      ],
+      "createdAt": "2026-12-01T14:00:00.000Z",
+      "sizeBytes": 694
+    },
+    {
+      "id": "tulip",
+      "title": "Tulip",
+      "titleDe": "Tulpe",
+      "file": "templates/nature/tulip.pdt",
+      "thumb": "templates/thumbs/tulip.svg",
+      "tags": [
+        "nature",
+        "easy"
+      ],
+      "createdAt": "2026-11-30T16:40:00.000Z",
+      "sizeBytes": 530
+    },
+    {
+      "id": "fish",
+      "title": "Fish",
+      "titleDe": "Fisch",
+      "file": "templates/animals/fish.pdt",
+      "thumb": "templates/thumbs/fish.svg",
+      "tags": [
+        "animals",
+        "easy"
+      ],
+      "createdAt": "2026-11-29T11:45:00.000Z",
+      "sizeBytes": 679
+    },
+    {
+      "id": "hot-air-balloon",
+      "title": "Hot Air Balloon",
+      "titleDe": "Heißluftballon",
+      "file": "templates/vehicles/hot-air-balloon.pdt",
+      "thumb": "templates/thumbs/hot-air-balloon.svg",
+      "tags": [
+        "vehicles",
+        "nature",
+        "easy"
+      ],
+      "createdAt": "2026-11-28T12:20:00.000Z",
+      "sizeBytes": 820
+    },
+    {
+      "id": "lighthouse",
+      "title": "Lighthouse",
+      "titleDe": "Leuchtturm",
+      "file": "templates/nature/lighthouse.pdt",
+      "thumb": "templates/thumbs/lighthouse.svg",
+      "tags": [
+        "nature",
+        "detailed"
+      ],
+      "createdAt": "2026-11-26T09:00:00.000Z",
+      "sizeBytes": 730
+    }
+  ]
+}

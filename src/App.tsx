@@ -1,51 +1,35 @@
-import { useState } from "react";
-import reactLogo from "./assets/react.svg";
-import { invoke } from "@tauri-apps/api/core";
-import "./App.css";
+import { useRoute } from "./app/router";
+import { BrowseScreen } from "./app/screens/BrowseScreen";
+import { EditorScreen } from "./app/screens/EditorScreen";
+import { LibraryScreen } from "./app/screens/LibraryScreen";
+import { SettingsScreen } from "./app/screens/SettingsScreen";
+import { useT } from "./i18n";
+import { useSettings } from "./storage/settings";
 
-function App() {
-  const [greetMsg, setGreetMsg] = useState("");
-  const [name, setName] = useState("");
-
-  async function greet() {
-    // Learn more about Tauri commands at https://tauri.app/develop/calling-rust/
-    setGreetMsg(await invoke("greet", { name }));
-  }
-
+function RotateHint() {
+  const t = useT();
   return (
-    <main className="container">
-      <h1>Welcome to Tauri + React</h1>
-
-      <div className="row">
-        <a href="https://vite.dev" target="_blank">
-          <img src="/vite.svg" className="logo vite" alt="Vite logo" />
-        </a>
-        <a href="https://tauri.app" target="_blank">
-          <img src="/tauri.svg" className="logo tauri" alt="Tauri logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <p>Click on the Tauri, Vite, and React logos to learn more.</p>
-
-      <form
-        className="row"
-        onSubmit={(e) => {
-          e.preventDefault();
-          greet();
-        }}
-      >
-        <input
-          id="greet-input"
-          onChange={(e) => setName(e.currentTarget.value)}
-          placeholder="Enter a name..."
-        />
-        <button type="submit">Greet</button>
-      </form>
-      <p>{greetMsg}</p>
-    </main>
+    <div className="rotate-hint" aria-hidden>
+      <div className="rotate-icon">⟳</div>
+      <h2>{t("rotate.title")}</h2>
+      <p>{t("rotate.body")}</p>
+    </div>
   );
 }
 
-export default App;
+export default function App() {
+  const route = useRoute();
+  const settings = useSettings();
+
+  return (
+    <div className={`app ${settings.childMode ? "child-mode" : ""}`}>
+      {route.name === "library" && <LibraryScreen />}
+      {route.name === "browse" && <BrowseScreen />}
+      {route.name === "settings" && <SettingsScreen />}
+      {route.name === "editor" && (
+        <EditorScreen key={route.id} id={route.id} />
+      )}
+      <RotateHint />
+    </div>
+  );
+}

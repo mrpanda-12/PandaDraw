@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pdt version="1">
+  <canvas width="1200" height="800" background="#ffffff" />
+  <region id="sky" name="Sky" fillable="true" d="M 0 0 H 1200 V 800 H 0 Z" />
+  <region id="band-outer" name="Rainbow" fillable="true" d="M 180 760 A 420 420 0 0 1 1020 760 L 960 760 A 360 360 0 0 0 240 760 Z" />
+  <region id="band-2" name="Rainbow" fillable="true" d="M 240 760 A 360 360 0 0 1 960 760 L 900 760 A 300 300 0 0 0 300 760 Z" />
+  <region id="band-3" name="Rainbow" fillable="true" d="M 300 760 A 300 300 0 0 1 900 760 L 840 760 A 240 240 0 0 0 360 760 Z" />
+  <region id="band-inner" name="Rainbow" fillable="true" d="M 360 760 A 240 240 0 0 1 840 760 L 780 760 A 180 180 0 0 0 420 760 Z" />
+  <region id="cloud-left" name="Cloud" fillable="true" d="M 130 740 C 96 740 78 706 98 684 C 74 656 94 618 126 624 C 132 584 182 570 208 602 C 232 566 288 574 296 616 C 332 612 356 650 334 678 C 358 700 344 740 310 740 Z" />
+  <region id="cloud-right" name="Cloud" fillable="true" d="M 890 740 C 856 740 838 706 858 684 C 834 656 854 618 886 624 C 892 584 942 570 968 602 C 992 566 1048 574 1056 616 C 1092 612 1116 650 1094 678 C 1118 700 1104 740 1070 740 Z" />
+  <outline d="M 180 760 A 420 420 0 0 1 1020 760" stroke="#1f2937" width="7" />
+  <outline d="M 240 760 A 360 360 0 0 1 960 760" stroke="#1f2937" width="7" />
+  <outline d="M 300 760 A 300 300 0 0 1 900 760" stroke="#1f2937" width="7" />
+  <outline d="M 360 760 A 240 240 0 0 1 840 760" stroke="#1f2937" width="7" />
+  <outline d="M 420 760 A 180 180 0 0 1 780 760" stroke="#1f2937" width="7" />
+  <outline d="M 130 740 C 96 740 78 706 98 684 C 74 656 94 618 126 624 C 132 584 182 570 208 602 C 232 566 288 574 296 616 C 332 612 356 650 334 678 C 358 700 344 740 310 740 Z" stroke="#1f2937" width="6" />
+  <outline d="M 890 740 C 856 740 838 706 858 684 C 834 656 854 618 886 624 C 892 584 942 570 968 602 C 992 566 1048 574 1056 616 C 1092 612 1116 650 1094 678 C 1118 700 1104 740 1070 740 Z" stroke="#1f2937" width="6" />
+</pdt>

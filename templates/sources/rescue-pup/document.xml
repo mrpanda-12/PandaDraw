@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pdt version="1">
+  <canvas width="1200" height="800" background="#ffffff" />
+  <region id="ear-left" name="Ear" fillable="true" d="M 435 300 C 340 320 315 440 352 520 C 390 566 444 518 444 452 Z" />
+  <region id="ear-right" name="Ear" fillable="true" d="M 765 300 C 860 320 885 440 848 520 C 810 566 756 518 756 452 Z" />
+  <region id="head" name="Head" fillable="true" d="M 410 420 a 190 190 0 1 0 380 0 a 190 190 0 1 0 -380 0 Z" />
+  <region id="cap" name="Cap" fillable="true" d="M 438 322 C 470 222 730 222 762 322 Z" />
+  <region id="cap-brim" name="Cap brim" fillable="true" d="M 438 322 H 792 C 802 322 802 350 790 350 H 438 Z" />
+  <region id="muzzle" name="Muzzle" fillable="true" d="M 500 500 a 100 74 0 1 0 200 0 a 100 74 0 1 0 -200 0 Z" />
+  <region id="collar" name="Collar" fillable="true" d="M 432 588 C 500 630 700 630 768 588 L 772 626 C 700 668 500 668 428 626 Z" />
+  <region id="badge" name="Badge" fillable="true" d="M 560 606 H 640 L 628 668 L 600 690 L 572 668 Z" />
+  <region id="tongue" name="Tongue" fillable="true" d="M 574 552 C 574 592 590 612 600 612 C 610 612 626 592 626 552 Z" />
+  <region id="eye-left" fillable="false" d="M 502 382 a 19 19 0 1 0 38 0 a 19 19 0 1 0 -38 0 Z" />
+  <region id="eye-right" fillable="false" d="M 660 382 a 19 19 0 1 0 38 0 a 19 19 0 1 0 -38 0 Z" />
+  <region id="nose" fillable="false" d="M 568 478 a 32 24 0 1 0 64 0 a 32 24 0 1 0 -64 0 Z" />
+  <outline d="M 435 300 C 340 320 315 440 352 520 C 390 566 444 518 444 452 Z" stroke="#1f2937" width="7" />
+  <outline d="M 765 300 C 860 320 885 440 848 520 C 810 566 756 518 756 452 Z" stroke="#1f2937" width="7" />
+  <outline d="M 410 420 a 190 190 0 1 0 380 0 a 190 190 0 1 0 -380 0 Z" stroke="#1f2937" width="7" />
+  <outline d="M 438 322 C 470 222 730 222 762 322 Z" stroke="#1f2937" width="7" />
+  <outline d="M 438 322 H 792 C 802 322 802 350 790 350 H 438 Z" stroke="#1f2937" width="6" />
+  <outline d="M 500 500 a 100 74 0 1 0 200 0 a 100 74 0 1 0 -200 0 Z" stroke="#1f2937" width="6" />
+  <outline d="M 432 588 C 500 630 700 630 768 588 L 772 626 C 700 668 500 668 428 626 Z" stroke="#1f2937" width="6" />
+  <outline d="M 560 606 H 640 L 628 668 L 600 690 L 572 668 Z" stroke="#1f2937" width="5" />
+  <outline d="M 574 552 C 574 592 590 612 600 612 C 610 612 626 592 626 552" stroke="#1f2937" width="5" />
+  <outline d="M 502 382 a 19 19 0 1 0 38 0 a 19 19 0 1 0 -38 0 Z" stroke="#1f2937" width="5" />
+  <outline d="M 660 382 a 19 19 0 1 0 38 0 a 19 19 0 1 0 -38 0 Z" stroke="#1f2937" width="5" />
+  <outline d="M 568 478 a 32 24 0 1 0 64 0 a 32 24 0 1 0 -64 0 Z" stroke="#1f2937" width="5" />
+  <outline d="M 600 502 C 590 526 574 534 560 522 M 600 502 C 610 526 626 534 640 522" stroke="#1f2937" width="5" />
+  <outline d="M 600 646 L 600 672 M 586 658 H 614" stroke="#1f2937" width="5" />
+  <outline d="M 640 300 H 760" stroke="#64748b" width="4" />
+</pdt>

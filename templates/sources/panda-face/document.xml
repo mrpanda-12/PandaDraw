@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pdt version="1">
+  <canvas width="1200" height="800" background="#ffffff" />
+  <region id="head" name="Head" fillable="true" d="M 345 420 a 255 255 0 1 0 510 0 a 255 255 0 1 0 -510 0 Z" />
+  <region id="ear-left" name="Ear" fillable="true" d="M 350 265 a 75 75 0 1 0 150 0 a 75 75 0 1 0 -150 0 Z" />
+  <region id="ear-right" name="Ear" fillable="true" d="M 700 265 a 75 75 0 1 0 150 0 a 75 75 0 1 0 -150 0 Z" />
+  <region id="patch-left" name="Eye patch" fillable="true" d="M 443 395 a 72 72 0 1 0 144 0 a 72 72 0 1 0 -144 0 Z" />
+  <region id="patch-right" name="Eye patch" fillable="true" d="M 613 395 a 72 72 0 1 0 144 0 a 72 72 0 1 0 -144 0 Z" />
+  <region id="muzzle" name="Muzzle" fillable="true" d="M 465 520 a 135 95 0 1 0 270 0 a 135 95 0 1 0 -270 0 Z" />
+  <region id="eye-left" fillable="false" d="M 491 395 a 24 24 0 1 0 48 0 a 24 24 0 1 0 -48 0 Z" />
+  <region id="eye-right" fillable="false" d="M 661 395 a 24 24 0 1 0 48 0 a 24 24 0 1 0 -48 0 Z" />
+  <region id="nose" fillable="false" d="M 566 490 a 34 24 0 1 0 68 0 a 34 24 0 1 0 -68 0 Z" />
+  <outline d="M 350 265 a 75 75 0 1 0 150 0 a 75 75 0 1 0 -150 0 Z" stroke="#1f2937" width="7" />
+  <outline d="M 700 265 a 75 75 0 1 0 150 0 a 75 75 0 1 0 -150 0 Z" stroke="#1f2937" width="7" />
+  <outline d="M 345 420 a 255 255 0 1 0 510 0 a 255 255 0 1 0 -510 0 Z" stroke="#1f2937" width="7" />
+  <outline d="M 443 395 a 72 72 0 1 0 144 0 a 72 72 0 1 0 -144 0 Z" stroke="#1f2937" width="6" />
+  <outline d="M 613 395 a 72 72 0 1 0 144 0 a 72 72 0 1 0 -144 0 Z" stroke="#1f2937" width="6" />
+  <outline d="M 491 395 a 24 24 0 1 0 48 0 a 24 24 0 1 0 -48 0 Z" stroke="#1f2937" width="6" />
+  <outline d="M 661 395 a 24 24 0 1 0 48 0 a 24 24 0 1 0 -48 0 Z" stroke="#1f2937" width="6" />
+  <outline d="M 465 520 a 135 95 0 1 0 270 0 a 135 95 0 1 0 -270 0 Z" stroke="#1f2937" width="6" />
+  <outline d="M 566 490 a 34 24 0 1 0 68 0 a 34 24 0 1 0 -68 0 Z" stroke="#1f2937" width="5" />
+  <outline d="M 600 514 C 590 538 570 544 556 532 M 600 514 C 610 538 630 544 644 532" stroke="#1f2937" width="5" />
+</pdt>

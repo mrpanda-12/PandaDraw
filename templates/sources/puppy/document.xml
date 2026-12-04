@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pdt version="1">
+  <canvas width="1200" height="800" background="#ffffff" />
+  <region id="head" name="Head" fillable="true" d="M 400 380 a 200 200 0 1 0 400 0 a 200 200 0 1 0 -400 0 Z" />
+  <region id="ear-left" name="Ear" fillable="true" d="M 430 230 C 330 250 300 380 340 470 C 380 520 440 470 440 400 Z" />
+  <region id="ear-right" name="Ear" fillable="true" d="M 770 230 C 870 250 900 380 860 470 C 820 520 760 470 760 400 Z" />
+  <region id="muzzle" name="Muzzle" fillable="true" d="M 495 470 a 105 78 0 1 0 210 0 a 105 78 0 1 0 -210 0 Z" />
+  <region id="tongue" name="Tongue" fillable="true" d="M 570 520 C 570 560 590 580 600 580 C 610 580 630 560 630 520 Z" />
+  <region id="eye-left" fillable="false" d="M 500 335 a 20 20 0 1 0 40 0 a 20 20 0 1 0 -40 0 Z" />
+  <region id="eye-right" fillable="false" d="M 660 335 a 20 20 0 1 0 40 0 a 20 20 0 1 0 -40 0 Z" />
+  <region id="nose" fillable="false" d="M 566 440 a 34 25 0 1 0 68 0 a 34 25 0 1 0 -68 0 Z" />
+  <outline d="M 430 230 C 330 250 300 380 340 470 C 380 520 440 470 440 400 Z" stroke="#1f2937" width="7" />
+  <outline d="M 770 230 C 870 250 900 380 860 470 C 820 520 760 470 760 400 Z" stroke="#1f2937" width="7" />
+  <outline d="M 400 380 a 200 200 0 1 0 400 0 a 200 200 0 1 0 -400 0 Z" stroke="#1f2937" width="7" />
+  <outline d="M 495 470 a 105 78 0 1 0 210 0 a 105 78 0 1 0 -210 0 Z" stroke="#1f2937" width="6" />
+  <outline d="M 500 335 a 20 20 0 1 0 40 0 a 20 20 0 1 0 -40 0 Z" stroke="#1f2937" width="6" />
+  <outline d="M 660 335 a 20 20 0 1 0 40 0 a 20 20 0 1 0 -40 0 Z" stroke="#1f2937" width="6" />
+  <outline d="M 566 440 a 34 25 0 1 0 68 0 a 34 25 0 1 0 -68 0 Z" stroke="#1f2937" width="5" />
+  <outline d="M 600 462 C 592 484 578 490 566 480 M 600 462 C 608 484 622 490 634 480" stroke="#1f2937" width="5" />
+  <outline d="M 570 520 C 570 560 590 580 600 580 C 610 580 630 560 630 520" stroke="#1f2937" width="5" />
+</pdt>

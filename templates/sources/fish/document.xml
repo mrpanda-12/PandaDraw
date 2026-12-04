@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pdt version="1">
+  <canvas width="1200" height="800" background="#ffffff" />
+  <region id="water" name="Water" fillable="true" d="M 0 0 H 1200 V 800 H 0 Z" />
+  <region id="tail" name="Tail" fillable="true" d="M 750 400 L 890 300 L 866 400 L 890 500 Z" />
+  <region id="fin-top" name="Fin" fillable="true" d="M 500 312 C 540 236 620 238 662 302 Z" />
+  <region id="fin-bottom" name="Fin" fillable="true" d="M 496 488 C 540 562 602 562 640 500 Z" />
+  <region id="body" name="Body" fillable="true" d="M 330 400 C 390 300 560 285 690 350 C 720 366 740 384 750 400 C 740 416 720 434 690 450 C 560 515 390 500 330 400 Z" />
+  <region id="eye" fillable="false" d="M 398 380 a 22 22 0 1 0 44 0 a 22 22 0 1 0 -44 0 Z" />
+  <region id="bubble-1" fillable="false" d="M 260 270 a 18 18 0 1 0 36 0 a 18 18 0 1 0 -36 0 Z" />
+  <region id="bubble-2" fillable="false" d="M 222 214 a 12 12 0 1 0 24 0 a 12 12 0 1 0 -24 0 Z" />
+  <outline d="M 750 400 L 890 300 L 866 400 L 890 500 Z" stroke="#1f2937" width="7" />
+  <outline d="M 500 312 C 540 236 620 238 662 302 Z" stroke="#1f2937" width="6" />
+  <outline d="M 496 488 C 540 562 602 562 640 500 Z" stroke="#1f2937" width="6" />
+  <outline d="M 330 400 C 390 300 560 285 690 350 C 720 366 740 384 750 400 C 740 416 720 434 690 450 C 560 515 390 500 330 400 Z" stroke="#1f2937" width="7" />
+  <outline d="M 398 380 a 22 22 0 1 0 44 0 a 22 22 0 1 0 -44 0 Z" stroke="#1f2937" width="6" />
+  <outline d="M 260 270 a 18 18 0 1 0 36 0 a 18 18 0 1 0 -36 0 Z" stroke="#64748b" width="4" />
+  <outline d="M 222 214 a 12 12 0 1 0 24 0 a 12 12 0 1 0 -24 0 Z" stroke="#64748b" width="4" />
+  <outline d="M 470 400 C 520 380 570 380 620 398 M 620 402 C 660 414 700 414 730 404" stroke="#64748b" width="4" />
+  <outline d="M 0 760 C 120 740 240 756 360 772 C 500 790 620 770 760 758 C 900 746 1040 762 1200 756" stroke="#64748b" width="5" />
+</pdt>
