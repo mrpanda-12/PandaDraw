@@ -1,0 +1,10 @@
+{
+  "id": "fruit-basket",
+  "title": "Fruit Basket",
+  "category": "food",
+  "tags": [
+    "food",
+    "detailed"
+  ],
+  "createdAt": "2026-11-18T00:00:00.000Z"
+}

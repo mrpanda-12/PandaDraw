@@ -179,6 +179,11 @@ function buildPreview(xml) {
   const paths = readTags(xml, "outline")
     .filter((outline) => (outline.d ?? "").trim())
     .map((outline) => {
+      if ((outline.fill ?? "").trim()) {
+        return `<path d="${escapeXml(outline.d)}" fill="${escapeXml(
+          outline.fill,
+        )}" fill-rule="evenodd"/>`;
+      }
       const strokeWidth =
         Number(outline.width) > 0 ? Number(outline.width) : 4;
       const stroke = outline.stroke ?? "#1f2937";

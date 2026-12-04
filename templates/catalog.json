@@ -1,201 +1,1206 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T14:34:00.011Z",
+  "generatedAt": "2026-12-04T16:41:12.101Z",
   "templates": [
     {
-      "id": "flower-pot",
-      "title": "Flower Pot",
-      "titleDe": "Blumentopf",
-      "file": "templates/nature/flower-pot.pdt",
-      "thumb": "templates/thumbs/flower-pot.svg",
+      "id": "cat-meadow",
+      "title": "Cat in the Meadow",
+      "file": "templates/animals/cat-meadow.pdt",
+      "thumb": "templates/thumbs/cat-meadow.svg",
       "tags": [
-        "nature",
+        "animals",
         "easy"
       ],
-      "createdAt": "2026-12-04T14:00:00.000Z",
-      "sizeBytes": 2111
+      "createdAt": "2026-12-04T12:00:00.000Z",
+      "sizeBytes": 43768
     },
     {
-      "id": "rescue-pup",
-      "title": "Rescue Pup",
-      "titleDe": "Rettungswelpe",
-      "file": "templates/animals/rescue-pup.pdt",
-      "thumb": "templates/thumbs/rescue-pup.svg",
+      "id": "puppy-park",
+      "title": "Puppy in the Park",
+      "file": "templates/animals/puppy-park.pdt",
+      "thumb": "templates/thumbs/puppy-park.svg",
+      "tags": [
+        "animals",
+        "easy"
+      ],
+      "createdAt": "2026-12-04T06:00:00.000Z",
+      "sizeBytes": 15279
+    },
+    {
+      "id": "owl-night",
+      "title": "Owl at Night",
+      "file": "templates/animals/owl-night.pdt",
+      "thumb": "templates/thumbs/owl-night.svg",
       "tags": [
         "animals",
         "detailed"
       ],
-      "createdAt": "2026-12-04T13:00:00.000Z",
-      "sizeBytes": 815
+      "createdAt": "2026-12-04T00:00:00.000Z",
+      "sizeBytes": 16394
     },
     {
-      "id": "daisy-flower",
-      "title": "Daisy",
-      "titleDe": "Gänseblümchen",
-      "file": "templates/nature/daisy-flower.pdt",
-      "thumb": "templates/thumbs/daisy-flower.svg",
+      "id": "fish-reef",
+      "title": "Fish on the Reef",
+      "file": "templates/animals/fish-reef.pdt",
+      "thumb": "templates/thumbs/fish-reef.svg",
       "tags": [
-        "nature",
-        "easy"
+        "animals",
+        "detailed"
       ],
-      "createdAt": "2026-12-04T11:00:00.000Z",
-      "sizeBytes": 966
+      "createdAt": "2026-12-03T18:00:00.000Z",
+      "sizeBytes": 39580
     },
     {
-      "id": "beach-ball",
-      "title": "Beach Ball",
-      "titleDe": "Strandball",
-      "file": "templates/misc/beach-ball.pdt",
-      "thumb": "templates/thumbs/beach-ball.svg",
-      "tags": [
-        "easy"
-      ],
-      "createdAt": "2026-12-04T09:15:00.000Z",
-      "sizeBytes": 482
-    },
-    {
-      "id": "panda-face",
-      "title": "Panda Face",
-      "titleDe": "Panda-Gesicht",
-      "file": "templates/animals/panda-face.pdt",
-      "thumb": "templates/thumbs/panda-face.svg",
+      "id": "whale-ocean",
+      "title": "Whale in the Ocean",
+      "file": "templates/animals/whale-ocean.pdt",
+      "thumb": "templates/thumbs/whale-ocean.svg",
       "tags": [
         "animals",
         "easy"
       ],
-      "createdAt": "2026-12-04T08:30:00.000Z",
-      "sizeBytes": 587
+      "createdAt": "2026-12-03T12:00:00.000Z",
+      "sizeBytes": 10506
     },
     {
-      "id": "puppy",
-      "title": "Puppy",
-      "titleDe": "Welpe",
-      "file": "templates/animals/puppy.pdt",
-      "thumb": "templates/thumbs/puppy.svg",
+      "id": "bunny-meadow",
+      "title": "Bunny in the Meadow",
+      "file": "templates/animals/bunny-meadow.pdt",
+      "thumb": "templates/thumbs/bunny-meadow.svg",
       "tags": [
         "animals",
         "easy"
       ],
-      "createdAt": "2026-12-03T20:00:00.000Z",
-      "sizeBytes": 615
+      "createdAt": "2026-12-03T06:00:00.000Z",
+      "sizeBytes": 55213
     },
     {
-      "id": "ice-cream",
-      "title": "Ice Cream",
-      "titleDe": "Eiscreme",
-      "file": "templates/food/ice-cream.pdt",
-      "thumb": "templates/thumbs/ice-cream.svg",
+      "id": "fox-forest",
+      "title": "Fox in the Forest",
+      "file": "templates/animals/fox-forest.pdt",
+      "thumb": "templates/thumbs/fox-forest.svg",
       "tags": [
-        "food",
+        "animals",
+        "detailed"
+      ],
+      "createdAt": "2026-12-03T00:00:00.000Z",
+      "sizeBytes": 52260
+    },
+    {
+      "id": "bear-forest",
+      "title": "Bear in the Forest",
+      "file": "templates/animals/bear-forest.pdt",
+      "thumb": "templates/thumbs/bear-forest.svg",
+      "tags": [
+        "animals",
         "easy"
       ],
-      "createdAt": "2026-12-03T17:10:00.000Z",
-      "sizeBytes": 505
+      "createdAt": "2026-12-02T18:00:00.000Z",
+      "sizeBytes": 27173
     },
     {
-      "id": "tulip-pot",
-      "title": "Tulip Pot",
-      "titleDe": "Tulpentopf",
-      "file": "templates/nature/tulip-pot.pdt",
-      "thumb": "templates/thumbs/tulip-pot.svg",
+      "id": "panda-bamboo",
+      "title": "Panda with Bamboo",
+      "file": "templates/animals/panda-bamboo.pdt",
+      "thumb": "templates/thumbs/panda-bamboo.svg",
       "tags": [
-        "nature",
+        "animals",
         "easy"
       ],
-      "createdAt": "2026-12-03T10:30:00.000Z",
-      "sizeBytes": 832
+      "createdAt": "2026-12-02T12:00:00.000Z",
+      "sizeBytes": 23367
     },
     {
-      "id": "rainbow-cloud",
-      "title": "Rainbow",
-      "titleDe": "Regenbogen",
-      "file": "templates/nature/rainbow-cloud.pdt",
-      "thumb": "templates/thumbs/rainbow-cloud.svg",
+      "id": "lion-savanna",
+      "title": "Lion on the Savanna",
+      "file": "templates/animals/lion-savanna.pdt",
+      "thumb": "templates/thumbs/lion-savanna.svg",
       "tags": [
-        "nature",
+        "animals",
+        "detailed"
+      ],
+      "createdAt": "2026-12-02T06:00:00.000Z",
+      "sizeBytes": 50741
+    },
+    {
+      "id": "tiger-jungle",
+      "title": "Tiger in the Jungle",
+      "file": "templates/animals/tiger-jungle.pdt",
+      "thumb": "templates/thumbs/tiger-jungle.svg",
+      "tags": [
+        "animals",
+        "detailed"
+      ],
+      "createdAt": "2026-12-02T00:00:00.000Z",
+      "sizeBytes": 46281
+    },
+    {
+      "id": "elephant-pond",
+      "title": "Elephant at the Pond",
+      "file": "templates/animals/elephant-pond.pdt",
+      "thumb": "templates/thumbs/elephant-pond.svg",
+      "tags": [
+        "animals",
+        "detailed"
+      ],
+      "createdAt": "2026-12-01T18:00:00.000Z",
+      "sizeBytes": 25338
+    },
+    {
+      "id": "penguin-ice",
+      "title": "Penguin on the Ice",
+      "file": "templates/animals/penguin-ice.pdt",
+      "thumb": "templates/thumbs/penguin-ice.svg",
+      "tags": [
+        "animals",
         "easy"
       ],
-      "createdAt": "2026-12-02T16:30:00.000Z",
-      "sizeBytes": 664
+      "createdAt": "2026-12-01T12:00:00.000Z",
+      "sizeBytes": 16277
     },
     {
-      "id": "airplane",
-      "title": "Airplane",
-      "titleDe": "Flugzeug",
-      "file": "templates/vehicles/airplane.pdt",
-      "thumb": "templates/thumbs/airplane.svg",
+      "id": "koala-tree",
+      "title": "Koala in the Tree",
+      "file": "templates/animals/koala-tree.pdt",
+      "thumb": "templates/thumbs/koala-tree.svg",
+      "tags": [
+        "animals",
+        "easy"
+      ],
+      "createdAt": "2026-12-01T06:00:00.000Z",
+      "sizeBytes": 16772
+    },
+    {
+      "id": "hedgehog-autumn",
+      "title": "Hedgehog in Autumn",
+      "file": "templates/animals/hedgehog-autumn.pdt",
+      "thumb": "templates/thumbs/hedgehog-autumn.svg",
+      "tags": [
+        "animals",
+        "detailed"
+      ],
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "sizeBytes": 23974
+    },
+    {
+      "id": "turtle-reef",
+      "title": "Turtle on the Reef",
+      "file": "templates/animals/turtle-reef.pdt",
+      "thumb": "templates/thumbs/turtle-reef.svg",
+      "tags": [
+        "animals",
+        "detailed"
+      ],
+      "createdAt": "2026-11-30T18:00:00.000Z",
+      "sizeBytes": 45496
+    },
+    {
+      "id": "octopus-cave",
+      "title": "Octopus in the Cave",
+      "file": "templates/animals/octopus-cave.pdt",
+      "thumb": "templates/thumbs/octopus-cave.svg",
+      "tags": [
+        "animals",
+        "detailed"
+      ],
+      "createdAt": "2026-11-30T12:00:00.000Z",
+      "sizeBytes": 34487
+    },
+    {
+      "id": "crab-beach",
+      "title": "Crab on the Beach",
+      "file": "templates/animals/crab-beach.pdt",
+      "thumb": "templates/thumbs/crab-beach.svg",
+      "tags": [
+        "animals",
+        "easy"
+      ],
+      "createdAt": "2026-11-30T06:00:00.000Z",
+      "sizeBytes": 13616
+    },
+    {
+      "id": "snail-garden",
+      "title": "Snail in the Garden",
+      "file": "templates/animals/snail-garden.pdt",
+      "thumb": "templates/thumbs/snail-garden.svg",
+      "tags": [
+        "animals",
+        "easy"
+      ],
+      "createdAt": "2026-11-30T00:00:00.000Z",
+      "sizeBytes": 13969
+    },
+    {
+      "id": "bee-flowers",
+      "title": "Bee on the Flowers",
+      "file": "templates/animals/bee-flowers.pdt",
+      "thumb": "templates/thumbs/bee-flowers.svg",
+      "tags": [
+        "animals",
+        "easy"
+      ],
+      "createdAt": "2026-11-29T18:00:00.000Z",
+      "sizeBytes": 44966
+    },
+    {
+      "id": "ladybug-leaf",
+      "title": "Ladybug on a Leaf",
+      "file": "templates/animals/ladybug-leaf.pdt",
+      "thumb": "templates/thumbs/ladybug-leaf.svg",
+      "tags": [
+        "animals",
+        "easy"
+      ],
+      "createdAt": "2026-11-29T12:00:00.000Z",
+      "sizeBytes": 17912
+    },
+    {
+      "id": "butterfly-garden",
+      "title": "Butterfly in the Garden",
+      "file": "templates/animals/butterfly-garden.pdt",
+      "thumb": "templates/thumbs/butterfly-garden.svg",
+      "tags": [
+        "animals",
+        "detailed"
+      ],
+      "createdAt": "2026-11-29T06:00:00.000Z",
+      "sizeBytes": 44864
+    },
+    {
+      "id": "dino-volcano",
+      "title": "Dinosaur and Volcano",
+      "file": "templates/animals/dino-volcano.pdt",
+      "thumb": "templates/thumbs/dino-volcano.svg",
+      "tags": [
+        "animals",
+        "detailed"
+      ],
+      "createdAt": "2026-11-29T00:00:00.000Z",
+      "sizeBytes": 23945
+    },
+    {
+      "id": "giraffe-savanna",
+      "title": "Giraffe on the Savanna",
+      "file": "templates/animals/giraffe-savanna.pdt",
+      "thumb": "templates/thumbs/giraffe-savanna.svg",
+      "tags": [
+        "animals",
+        "detailed"
+      ],
+      "createdAt": "2026-11-28T18:00:00.000Z",
+      "sizeBytes": 42199
+    },
+    {
+      "id": "deer-forest",
+      "title": "Deer in the Forest",
+      "file": "templates/animals/deer-forest.pdt",
+      "thumb": "templates/thumbs/deer-forest.svg",
+      "tags": [
+        "animals",
+        "detailed"
+      ],
+      "createdAt": "2026-11-28T12:00:00.000Z",
+      "sizeBytes": 31700
+    },
+    {
+      "id": "sheep-farm",
+      "title": "Sheep on the Farm",
+      "file": "templates/animals/sheep-farm.pdt",
+      "thumb": "templates/thumbs/sheep-farm.svg",
+      "tags": [
+        "animals",
+        "easy"
+      ],
+      "createdAt": "2026-11-28T06:00:00.000Z",
+      "sizeBytes": 16104
+    },
+    {
+      "id": "cow-barn",
+      "title": "Cow by the Barn",
+      "file": "templates/animals/cow-barn.pdt",
+      "thumb": "templates/thumbs/cow-barn.svg",
+      "tags": [
+        "animals",
+        "easy"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z",
+      "sizeBytes": 27946
+    },
+    {
+      "id": "pig-puddle",
+      "title": "Pig in the Puddle",
+      "file": "templates/animals/pig-puddle.pdt",
+      "thumb": "templates/thumbs/pig-puddle.svg",
+      "tags": [
+        "animals",
+        "easy"
+      ],
+      "createdAt": "2026-11-27T18:00:00.000Z",
+      "sizeBytes": 22589
+    },
+    {
+      "id": "frog-pond",
+      "title": "Frog at the Pond",
+      "file": "templates/animals/frog-pond.pdt",
+      "thumb": "templates/thumbs/frog-pond.svg",
+      "tags": [
+        "animals",
+        "easy"
+      ],
+      "createdAt": "2026-11-27T12:00:00.000Z",
+      "sizeBytes": 26711
+    },
+    {
+      "id": "monkey-vines",
+      "title": "Monkey in the Vines",
+      "file": "templates/animals/monkey-vines.pdt",
+      "thumb": "templates/thumbs/monkey-vines.svg",
+      "tags": [
+        "animals",
+        "detailed"
+      ],
+      "createdAt": "2026-11-27T06:00:00.000Z",
+      "sizeBytes": 28689
+    },
+    {
+      "id": "car-road",
+      "title": "Car on the Road",
+      "file": "templates/vehicles/car-road.pdt",
+      "thumb": "templates/thumbs/car-road.svg",
+      "tags": [
+        "vehicles",
+        "easy"
+      ],
+      "createdAt": "2026-11-27T00:00:00.000Z",
+      "sizeBytes": 13003
+    },
+    {
+      "id": "race-car",
+      "title": "Race Car",
+      "file": "templates/vehicles/race-car.pdt",
+      "thumb": "templates/thumbs/race-car.svg",
+      "tags": [
+        "vehicles",
+        "easy"
+      ],
+      "createdAt": "2026-11-26T18:00:00.000Z",
+      "sizeBytes": 20574
+    },
+    {
+      "id": "fire-truck",
+      "title": "Fire Truck",
+      "file": "templates/vehicles/fire-truck.pdt",
+      "thumb": "templates/thumbs/fire-truck.svg",
       "tags": [
         "vehicles",
         "detailed"
       ],
-      "createdAt": "2026-12-02T10:05:00.000Z",
-      "sizeBytes": 750
+      "createdAt": "2026-11-26T12:00:00.000Z",
+      "sizeBytes": 34869
     },
     {
-      "id": "butterfly",
-      "title": "Butterfly",
-      "titleDe": "Schmetterling",
-      "file": "templates/nature/butterfly.pdt",
-      "thumb": "templates/thumbs/butterfly.svg",
+      "id": "school-bus",
+      "title": "School Bus",
+      "file": "templates/vehicles/school-bus.pdt",
+      "thumb": "templates/thumbs/school-bus.svg",
       "tags": [
-        "nature",
+        "vehicles",
+        "easy"
+      ],
+      "createdAt": "2026-11-26T06:00:00.000Z",
+      "sizeBytes": 24851
+    },
+    {
+      "id": "steam-train",
+      "title": "Steam Train",
+      "file": "templates/vehicles/steam-train.pdt",
+      "thumb": "templates/thumbs/steam-train.svg",
+      "tags": [
+        "vehicles",
         "detailed"
       ],
-      "createdAt": "2026-12-01T14:00:00.000Z",
-      "sizeBytes": 694
+      "createdAt": "2026-11-26T00:00:00.000Z",
+      "sizeBytes": 30637
     },
     {
-      "id": "tulip",
-      "title": "Tulip",
-      "titleDe": "Tulpe",
-      "file": "templates/nature/tulip.pdt",
-      "thumb": "templates/thumbs/tulip.svg",
+      "id": "airplane-sky",
+      "title": "Airplane in the Sky",
+      "file": "templates/vehicles/airplane-sky.pdt",
+      "thumb": "templates/thumbs/airplane-sky.svg",
       "tags": [
-        "nature",
+        "vehicles",
         "easy"
       ],
-      "createdAt": "2026-11-30T16:40:00.000Z",
-      "sizeBytes": 530
-    },
-    {
-      "id": "fish",
-      "title": "Fish",
-      "titleDe": "Fisch",
-      "file": "templates/animals/fish.pdt",
-      "thumb": "templates/thumbs/fish.svg",
-      "tags": [
-        "animals",
-        "easy"
-      ],
-      "createdAt": "2026-11-29T11:45:00.000Z",
-      "sizeBytes": 679
+      "createdAt": "2026-11-25T18:00:00.000Z",
+      "sizeBytes": 12517
     },
     {
       "id": "hot-air-balloon",
       "title": "Hot Air Balloon",
-      "titleDe": "Heißluftballon",
       "file": "templates/vehicles/hot-air-balloon.pdt",
       "thumb": "templates/thumbs/hot-air-balloon.svg",
       "tags": [
         "vehicles",
-        "nature",
         "easy"
       ],
-      "createdAt": "2026-11-28T12:20:00.000Z",
-      "sizeBytes": 820
+      "createdAt": "2026-11-25T12:00:00.000Z",
+      "sizeBytes": 10501
     },
     {
-      "id": "lighthouse",
-      "title": "Lighthouse",
-      "titleDe": "Leuchtturm",
-      "file": "templates/nature/lighthouse.pdt",
-      "thumb": "templates/thumbs/lighthouse.svg",
+      "id": "rocket-space",
+      "title": "Rocket in Space",
+      "file": "templates/vehicles/rocket-space.pdt",
+      "thumb": "templates/thumbs/rocket-space.svg",
+      "tags": [
+        "vehicles",
+        "detailed"
+      ],
+      "createdAt": "2026-11-25T06:00:00.000Z",
+      "sizeBytes": 14990
+    },
+    {
+      "id": "sailboat-sea",
+      "title": "Sailboat at Sea",
+      "file": "templates/vehicles/sailboat-sea.pdt",
+      "thumb": "templates/thumbs/sailboat-sea.svg",
+      "tags": [
+        "vehicles",
+        "easy"
+      ],
+      "createdAt": "2026-11-25T00:00:00.000Z",
+      "sizeBytes": 9879
+    },
+    {
+      "id": "submarine-deep",
+      "title": "Submarine in the Deep",
+      "file": "templates/vehicles/submarine-deep.pdt",
+      "thumb": "templates/thumbs/submarine-deep.svg",
+      "tags": [
+        "vehicles",
+        "detailed"
+      ],
+      "createdAt": "2026-11-24T18:00:00.000Z",
+      "sizeBytes": 21517
+    },
+    {
+      "id": "tractor-farm",
+      "title": "Tractor on the Farm",
+      "file": "templates/vehicles/tractor-farm.pdt",
+      "thumb": "templates/thumbs/tractor-farm.svg",
+      "tags": [
+        "vehicles",
+        "easy"
+      ],
+      "createdAt": "2026-11-24T12:00:00.000Z",
+      "sizeBytes": 35275
+    },
+    {
+      "id": "bicycle-park",
+      "title": "Bicycle in the Park",
+      "file": "templates/vehicles/bicycle-park.pdt",
+      "thumb": "templates/thumbs/bicycle-park.svg",
+      "tags": [
+        "vehicles",
+        "easy"
+      ],
+      "createdAt": "2026-11-24T06:00:00.000Z",
+      "sizeBytes": 29555
+    },
+    {
+      "id": "helicopter-sky",
+      "title": "Helicopter in the Sky",
+      "file": "templates/vehicles/helicopter-sky.pdt",
+      "thumb": "templates/thumbs/helicopter-sky.svg",
+      "tags": [
+        "vehicles",
+        "easy"
+      ],
+      "createdAt": "2026-11-24T00:00:00.000Z",
+      "sizeBytes": 10230
+    },
+    {
+      "id": "dump-truck-site",
+      "title": "Dump Truck at the Site",
+      "file": "templates/vehicles/dump-truck-site.pdt",
+      "thumb": "templates/thumbs/dump-truck-site.svg",
+      "tags": [
+        "vehicles",
+        "detailed"
+      ],
+      "createdAt": "2026-11-23T18:00:00.000Z",
+      "sizeBytes": 26131
+    },
+    {
+      "id": "monster-truck",
+      "title": "Monster Truck",
+      "file": "templates/vehicles/monster-truck.pdt",
+      "thumb": "templates/thumbs/monster-truck.svg",
+      "tags": [
+        "vehicles",
+        "detailed"
+      ],
+      "createdAt": "2026-11-23T12:00:00.000Z",
+      "sizeBytes": 46656
+    },
+    {
+      "id": "lighthouse-coast",
+      "title": "Lighthouse on the Coast",
+      "file": "templates/nature/lighthouse-coast.pdt",
+      "thumb": "templates/thumbs/lighthouse-coast.svg",
       "tags": [
         "nature",
         "detailed"
       ],
-      "createdAt": "2026-11-26T09:00:00.000Z",
-      "sizeBytes": 730
+      "createdAt": "2026-11-23T06:00:00.000Z",
+      "sizeBytes": 12185
+    },
+    {
+      "id": "waterfall-jungle",
+      "title": "Waterfall in the Jungle",
+      "file": "templates/nature/waterfall-jungle.pdt",
+      "thumb": "templates/thumbs/waterfall-jungle.svg",
+      "tags": [
+        "nature",
+        "detailed"
+      ],
+      "createdAt": "2026-11-23T00:00:00.000Z",
+      "sizeBytes": 53580
+    },
+    {
+      "id": "mountain-lake",
+      "title": "Mountain Lake",
+      "file": "templates/nature/mountain-lake.pdt",
+      "thumb": "templates/thumbs/mountain-lake.svg",
+      "tags": [
+        "nature",
+        "detailed"
+      ],
+      "createdAt": "2026-11-22T18:00:00.000Z",
+      "sizeBytes": 43826
+    },
+    {
+      "id": "beach-island",
+      "title": "Beach Island",
+      "file": "templates/nature/beach-island.pdt",
+      "thumb": "templates/thumbs/beach-island.svg",
+      "tags": [
+        "nature",
+        "easy"
+      ],
+      "createdAt": "2026-11-22T12:00:00.000Z",
+      "sizeBytes": 13558
+    },
+    {
+      "id": "cactus-desert",
+      "title": "Cactus in the Desert",
+      "file": "templates/nature/cactus-desert.pdt",
+      "thumb": "templates/thumbs/cactus-desert.svg",
+      "tags": [
+        "nature",
+        "easy"
+      ],
+      "createdAt": "2026-11-22T06:00:00.000Z",
+      "sizeBytes": 18587
+    },
+    {
+      "id": "sunflower-field",
+      "title": "Sunflower Field",
+      "file": "templates/nature/sunflower-field.pdt",
+      "thumb": "templates/thumbs/sunflower-field.svg",
+      "tags": [
+        "nature",
+        "detailed"
+      ],
+      "createdAt": "2026-11-22T00:00:00.000Z",
+      "sizeBytes": 57282
+    },
+    {
+      "id": "mushroom-glade",
+      "title": "Mushroom Glade",
+      "file": "templates/nature/mushroom-glade.pdt",
+      "thumb": "templates/thumbs/mushroom-glade.svg",
+      "tags": [
+        "nature",
+        "easy"
+      ],
+      "createdAt": "2026-11-21T18:00:00.000Z",
+      "sizeBytes": 50352
+    },
+    {
+      "id": "rainbow-meadow",
+      "title": "Rainbow Meadow",
+      "file": "templates/nature/rainbow-meadow.pdt",
+      "thumb": "templates/thumbs/rainbow-meadow.svg",
+      "tags": [
+        "nature",
+        "easy"
+      ],
+      "createdAt": "2026-11-21T12:00:00.000Z",
+      "sizeBytes": 55680
+    },
+    {
+      "id": "garden-gate",
+      "title": "Garden Gate",
+      "file": "templates/nature/garden-gate.pdt",
+      "thumb": "templates/thumbs/garden-gate.svg",
+      "tags": [
+        "nature",
+        "detailed"
+      ],
+      "createdAt": "2026-11-21T06:00:00.000Z",
+      "sizeBytes": 72259
+    },
+    {
+      "id": "autumn-tree",
+      "title": "Autumn Tree",
+      "file": "templates/nature/autumn-tree.pdt",
+      "thumb": "templates/thumbs/autumn-tree.svg",
+      "tags": [
+        "nature",
+        "detailed"
+      ],
+      "createdAt": "2026-11-21T00:00:00.000Z",
+      "sizeBytes": 35057
+    },
+    {
+      "id": "snow-forest",
+      "title": "Snow Forest",
+      "file": "templates/nature/snow-forest.pdt",
+      "thumb": "templates/thumbs/snow-forest.svg",
+      "tags": [
+        "nature",
+        "detailed"
+      ],
+      "createdAt": "2026-11-20T18:00:00.000Z",
+      "sizeBytes": 27218
+    },
+    {
+      "id": "volcano-island",
+      "title": "Volcano Island",
+      "file": "templates/nature/volcano-island.pdt",
+      "thumb": "templates/thumbs/volcano-island.svg",
+      "tags": [
+        "nature",
+        "detailed"
+      ],
+      "createdAt": "2026-11-20T12:00:00.000Z",
+      "sizeBytes": 20361
+    },
+    {
+      "id": "pond-lily",
+      "title": "Pond with Lilies",
+      "file": "templates/nature/pond-lily.pdt",
+      "thumb": "templates/thumbs/pond-lily.svg",
+      "tags": [
+        "nature",
+        "detailed"
+      ],
+      "createdAt": "2026-11-20T06:00:00.000Z",
+      "sizeBytes": 34121
+    },
+    {
+      "id": "windmill-field",
+      "title": "Windmill in the Field",
+      "file": "templates/nature/windmill-field.pdt",
+      "thumb": "templates/thumbs/windmill-field.svg",
+      "tags": [
+        "nature",
+        "easy"
+      ],
+      "createdAt": "2026-11-20T00:00:00.000Z",
+      "sizeBytes": 64466
+    },
+    {
+      "id": "treehouse",
+      "title": "Treehouse",
+      "file": "templates/nature/treehouse.pdt",
+      "thumb": "templates/thumbs/treehouse.svg",
+      "tags": [
+        "nature",
+        "detailed"
+      ],
+      "createdAt": "2026-11-19T18:00:00.000Z",
+      "sizeBytes": 26602
+    },
+    {
+      "id": "birthday-cake",
+      "title": "Birthday Cake",
+      "file": "templates/food/birthday-cake.pdt",
+      "thumb": "templates/thumbs/birthday-cake.svg",
+      "tags": [
+        "food",
+        "easy"
+      ],
+      "createdAt": "2026-11-19T12:00:00.000Z",
+      "sizeBytes": 12962
+    },
+    {
+      "id": "cupcake",
+      "title": "Cupcake",
+      "file": "templates/food/cupcake.pdt",
+      "thumb": "templates/thumbs/cupcake.svg",
+      "tags": [
+        "food",
+        "easy"
+      ],
+      "createdAt": "2026-11-19T06:00:00.000Z",
+      "sizeBytes": 6609
+    },
+    {
+      "id": "ice-cream-sundae",
+      "title": "Ice Cream Sundae",
+      "file": "templates/food/ice-cream-sundae.pdt",
+      "thumb": "templates/thumbs/ice-cream-sundae.svg",
+      "tags": [
+        "food",
+        "easy"
+      ],
+      "createdAt": "2026-11-19T00:00:00.000Z",
+      "sizeBytes": 8782
+    },
+    {
+      "id": "donut",
+      "title": "Donut",
+      "file": "templates/food/donut.pdt",
+      "thumb": "templates/thumbs/donut.svg",
+      "tags": [
+        "food",
+        "easy"
+      ],
+      "createdAt": "2026-11-18T18:00:00.000Z",
+      "sizeBytes": 10228
+    },
+    {
+      "id": "pizza",
+      "title": "Pizza",
+      "file": "templates/food/pizza.pdt",
+      "thumb": "templates/thumbs/pizza.svg",
+      "tags": [
+        "food",
+        "detailed"
+      ],
+      "createdAt": "2026-11-18T12:00:00.000Z",
+      "sizeBytes": 25896
+    },
+    {
+      "id": "burger",
+      "title": "Burger",
+      "file": "templates/food/burger.pdt",
+      "thumb": "templates/thumbs/burger.svg",
+      "tags": [
+        "food",
+        "detailed"
+      ],
+      "createdAt": "2026-11-18T06:00:00.000Z",
+      "sizeBytes": 18911
+    },
+    {
+      "id": "fruit-basket",
+      "title": "Fruit Basket",
+      "file": "templates/food/fruit-basket.pdt",
+      "thumb": "templates/thumbs/fruit-basket.svg",
+      "tags": [
+        "food",
+        "detailed"
+      ],
+      "createdAt": "2026-11-18T00:00:00.000Z",
+      "sizeBytes": 18856
+    },
+    {
+      "id": "cookies-milk",
+      "title": "Cookies and Milk",
+      "file": "templates/food/cookies-milk.pdt",
+      "thumb": "templates/thumbs/cookies-milk.svg",
+      "tags": [
+        "food",
+        "easy"
+      ],
+      "createdAt": "2026-11-17T18:00:00.000Z",
+      "sizeBytes": 12699
+    },
+    {
+      "id": "lollipop",
+      "title": "Lollipops",
+      "file": "templates/food/lollipop.pdt",
+      "thumb": "templates/thumbs/lollipop.svg",
+      "tags": [
+        "food",
+        "easy"
+      ],
+      "createdAt": "2026-11-17T12:00:00.000Z",
+      "sizeBytes": 19559
+    },
+    {
+      "id": "watermelon",
+      "title": "Watermelon Picnic",
+      "file": "templates/food/watermelon.pdt",
+      "thumb": "templates/thumbs/watermelon.svg",
+      "tags": [
+        "food",
+        "easy"
+      ],
+      "createdAt": "2026-11-17T06:00:00.000Z",
+      "sizeBytes": 23482
+    },
+    {
+      "id": "pancakes",
+      "title": "Pancake Stack",
+      "file": "templates/food/pancakes.pdt",
+      "thumb": "templates/thumbs/pancakes.svg",
+      "tags": [
+        "food",
+        "easy"
+      ],
+      "createdAt": "2026-11-17T00:00:00.000Z",
+      "sizeBytes": 11227
+    },
+    {
+      "id": "tea-party",
+      "title": "Tea Party",
+      "file": "templates/food/tea-party.pdt",
+      "thumb": "templates/thumbs/tea-party.svg",
+      "tags": [
+        "food",
+        "detailed"
+      ],
+      "createdAt": "2026-11-16T18:00:00.000Z",
+      "sizeBytes": 22539
+    },
+    {
+      "id": "castle-hill",
+      "title": "Castle on the Hill",
+      "file": "templates/fantasy/castle-hill.pdt",
+      "thumb": "templates/thumbs/castle-hill.svg",
+      "tags": [
+        "fantasy",
+        "detailed"
+      ],
+      "createdAt": "2026-11-16T12:00:00.000Z",
+      "sizeBytes": 22972
+    },
+    {
+      "id": "unicorn-meadow",
+      "title": "Unicorn in the Meadow",
+      "file": "templates/fantasy/unicorn-meadow.pdt",
+      "thumb": "templates/thumbs/unicorn-meadow.svg",
+      "tags": [
+        "fantasy",
+        "detailed"
+      ],
+      "createdAt": "2026-11-16T06:00:00.000Z",
+      "sizeBytes": 70076
+    },
+    {
+      "id": "dragon-cave",
+      "title": "Dragon and Treasure",
+      "file": "templates/fantasy/dragon-cave.pdt",
+      "thumb": "templates/thumbs/dragon-cave.svg",
+      "tags": [
+        "fantasy",
+        "detailed"
+      ],
+      "createdAt": "2026-11-16T00:00:00.000Z",
+      "sizeBytes": 44153
+    },
+    {
+      "id": "mermaid-lagoon",
+      "title": "Mermaid Lagoon",
+      "file": "templates/fantasy/mermaid-lagoon.pdt",
+      "thumb": "templates/thumbs/mermaid-lagoon.svg",
+      "tags": [
+        "fantasy",
+        "detailed"
+      ],
+      "createdAt": "2026-11-15T18:00:00.000Z",
+      "sizeBytes": 25729
+    },
+    {
+      "id": "fairy-garden",
+      "title": "Fairy Garden",
+      "file": "templates/fantasy/fairy-garden.pdt",
+      "thumb": "templates/thumbs/fairy-garden.svg",
+      "tags": [
+        "fantasy",
+        "detailed"
+      ],
+      "createdAt": "2026-11-15T12:00:00.000Z",
+      "sizeBytes": 56491
+    },
+    {
+      "id": "robot-workshop",
+      "title": "Robot Workshop",
+      "file": "templates/fantasy/robot-workshop.pdt",
+      "thumb": "templates/thumbs/robot-workshop.svg",
+      "tags": [
+        "fantasy",
+        "detailed"
+      ],
+      "createdAt": "2026-11-15T06:00:00.000Z",
+      "sizeBytes": 41993
+    },
+    {
+      "id": "wizard-tower",
+      "title": "Wizard Tower",
+      "file": "templates/fantasy/wizard-tower.pdt",
+      "thumb": "templates/thumbs/wizard-tower.svg",
+      "tags": [
+        "fantasy",
+        "detailed"
+      ],
+      "createdAt": "2026-11-15T00:00:00.000Z",
+      "sizeBytes": 14430
+    },
+    {
+      "id": "astronaut-moon",
+      "title": "Astronaut on the Moon",
+      "file": "templates/space/astronaut-moon.pdt",
+      "thumb": "templates/thumbs/astronaut-moon.svg",
+      "tags": [
+        "space",
+        "detailed"
+      ],
+      "createdAt": "2026-11-14T18:00:00.000Z",
+      "sizeBytes": 20069
+    },
+    {
+      "id": "space-station",
+      "title": "Space Station",
+      "file": "templates/space/space-station.pdt",
+      "thumb": "templates/thumbs/space-station.svg",
+      "tags": [
+        "space",
+        "detailed"
+      ],
+      "createdAt": "2026-11-14T12:00:00.000Z",
+      "sizeBytes": 22356
+    },
+    {
+      "id": "treasure-chest",
+      "title": "Treasure Chest",
+      "file": "templates/fantasy/treasure-chest.pdt",
+      "thumb": "templates/thumbs/treasure-chest.svg",
+      "tags": [
+        "fantasy",
+        "detailed"
+      ],
+      "createdAt": "2026-11-14T06:00:00.000Z",
+      "sizeBytes": 32629
+    },
+    {
+      "id": "pirate-ship",
+      "title": "Pirate Ship",
+      "file": "templates/fantasy/pirate-ship.pdt",
+      "thumb": "templates/thumbs/pirate-ship.svg",
+      "tags": [
+        "fantasy",
+        "detailed"
+      ],
+      "createdAt": "2026-11-14T00:00:00.000Z",
+      "sizeBytes": 20547
+    },
+    {
+      "id": "phoenix-sky",
+      "title": "Phoenix in the Sky",
+      "file": "templates/fantasy/phoenix-sky.pdt",
+      "thumb": "templates/thumbs/phoenix-sky.svg",
+      "tags": [
+        "fantasy",
+        "detailed"
+      ],
+      "createdAt": "2026-11-13T18:00:00.000Z",
+      "sizeBytes": 21944
+    },
+    {
+      "id": "crystal-cave",
+      "title": "Crystal Cave",
+      "file": "templates/fantasy/crystal-cave.pdt",
+      "thumb": "templates/thumbs/crystal-cave.svg",
+      "tags": [
+        "fantasy",
+        "detailed"
+      ],
+      "createdAt": "2026-11-13T12:00:00.000Z",
+      "sizeBytes": 30088
+    },
+    {
+      "id": "snowman",
+      "title": "Snowman",
+      "file": "templates/holidays/snowman.pdt",
+      "thumb": "templates/thumbs/snowman.svg",
+      "tags": [
+        "holidays",
+        "easy"
+      ],
+      "createdAt": "2026-11-13T06:00:00.000Z",
+      "sizeBytes": 13063
+    },
+    {
+      "id": "christmas-tree",
+      "title": "Christmas Tree",
+      "file": "templates/holidays/christmas-tree.pdt",
+      "thumb": "templates/thumbs/christmas-tree.svg",
+      "tags": [
+        "holidays",
+        "detailed"
+      ],
+      "createdAt": "2026-11-13T00:00:00.000Z",
+      "sizeBytes": 11234
+    },
+    {
+      "id": "gingerbread-house",
+      "title": "Gingerbread House",
+      "file": "templates/holidays/gingerbread-house.pdt",
+      "thumb": "templates/thumbs/gingerbread-house.svg",
+      "tags": [
+        "holidays",
+        "detailed"
+      ],
+      "createdAt": "2026-11-12T18:00:00.000Z",
+      "sizeBytes": 18411
+    },
+    {
+      "id": "pumpkin-patch",
+      "title": "Pumpkin Patch",
+      "file": "templates/holidays/pumpkin-patch.pdt",
+      "thumb": "templates/thumbs/pumpkin-patch.svg",
+      "tags": [
+        "holidays",
+        "easy"
+      ],
+      "createdAt": "2026-11-12T12:00:00.000Z",
+      "sizeBytes": 41451
+    },
+    {
+      "id": "easter-eggs",
+      "title": "Easter Eggs",
+      "file": "templates/holidays/easter-eggs.pdt",
+      "thumb": "templates/thumbs/easter-eggs.svg",
+      "tags": [
+        "holidays",
+        "detailed"
+      ],
+      "createdAt": "2026-11-12T06:00:00.000Z",
+      "sizeBytes": 32688
+    },
+    {
+      "id": "heart-balloons",
+      "title": "Heart Balloons",
+      "file": "templates/holidays/heart-balloons.pdt",
+      "thumb": "templates/thumbs/heart-balloons.svg",
+      "tags": [
+        "holidays",
+        "easy"
+      ],
+      "createdAt": "2026-11-12T00:00:00.000Z",
+      "sizeBytes": 14826
+    },
+    {
+      "id": "gift-boxes",
+      "title": "Gift Boxes",
+      "file": "templates/holidays/gift-boxes.pdt",
+      "thumb": "templates/thumbs/gift-boxes.svg",
+      "tags": [
+        "holidays",
+        "easy"
+      ],
+      "createdAt": "2026-11-11T18:00:00.000Z",
+      "sizeBytes": 10441
+    },
+    {
+      "id": "fireworks",
+      "title": "Fireworks Night",
+      "file": "templates/holidays/fireworks.pdt",
+      "thumb": "templates/thumbs/fireworks.svg",
+      "tags": [
+        "holidays",
+        "detailed"
+      ],
+      "createdAt": "2026-11-11T12:00:00.000Z",
+      "sizeBytes": 21289
+    },
+    {
+      "id": "holiday-wreath",
+      "title": "Holiday Wreath",
+      "file": "templates/holidays/holiday-wreath.pdt",
+      "thumb": "templates/thumbs/holiday-wreath.svg",
+      "tags": [
+        "holidays",
+        "detailed"
+      ],
+      "createdAt": "2026-11-11T06:00:00.000Z",
+      "sizeBytes": 32582
+    },
+    {
+      "id": "birthday-balloons",
+      "title": "Birthday Balloons",
+      "file": "templates/holidays/birthday-balloons.pdt",
+      "thumb": "templates/thumbs/birthday-balloons.svg",
+      "tags": [
+        "holidays",
+        "easy"
+      ],
+      "createdAt": "2026-11-11T00:00:00.000Z",
+      "sizeBytes": 9020
+    },
+    {
+      "id": "mandala-flowers",
+      "title": "Flower Mandala",
+      "file": "templates/mandala/mandala-flowers.pdt",
+      "thumb": "templates/thumbs/mandala-flowers.svg",
+      "tags": [
+        "mandala",
+        "detailed"
+      ],
+      "createdAt": "2026-11-10T18:00:00.000Z",
+      "sizeBytes": 41347
+    },
+    {
+      "id": "mandala-stars",
+      "title": "Star Mandala",
+      "file": "templates/mandala/mandala-stars.pdt",
+      "thumb": "templates/thumbs/mandala-stars.svg",
+      "tags": [
+        "mandala",
+        "detailed"
+      ],
+      "createdAt": "2026-11-10T12:00:00.000Z",
+      "sizeBytes": 37712
+    },
+    {
+      "id": "mandala-butterflies",
+      "title": "Butterfly Mandala",
+      "file": "templates/mandala/mandala-butterflies.pdt",
+      "thumb": "templates/thumbs/mandala-butterflies.svg",
+      "tags": [
+        "mandala",
+        "detailed"
+      ],
+      "createdAt": "2026-11-10T06:00:00.000Z",
+      "sizeBytes": 72300
+    },
+    {
+      "id": "stained-glass",
+      "title": "Stained Glass",
+      "file": "templates/mandala/stained-glass.pdt",
+      "thumb": "templates/thumbs/stained-glass.svg",
+      "tags": [
+        "mandala",
+        "detailed"
+      ],
+      "createdAt": "2026-11-10T00:00:00.000Z",
+      "sizeBytes": 11282
+    },
+    {
+      "id": "doodle-cats",
+      "title": "Doodle Cats",
+      "file": "templates/mandala/doodle-cats.pdt",
+      "thumb": "templates/thumbs/doodle-cats.svg",
+      "tags": [
+        "mandala",
+        "detailed"
+      ],
+      "createdAt": "2026-11-09T18:00:00.000Z",
+      "sizeBytes": 18550
     }
   ]
 }

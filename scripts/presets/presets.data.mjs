@@ -1,0 +1,123 @@
+/**
+ * The 100 preset pages. `scene` is appended to STYLE_PROMPT and sent to the
+ * image generator; the resulting art is traced into a `.pdt` by
+ * scripts/import-presets.mjs.
+ */
+export const STYLE_PROMPT =
+  "Coloring book page for children. Pure black clean bold outlines on a plain white background, even line weight, simple closed shapes, no shading, no hatching, no grey tones, no colour fill, no text, no watermark, landscape composition, the whole scene fully visible, no border frame, no page edges.";
+
+export const PRESETS = [
+  // ------------------------------------------------------------- animals
+  ["cat-meadow", "Cat in the Meadow", "animals", ["animals", "easy"], "a fluffy kitten sitting in a flower meadow with daisies, grass tufts, two clouds and a smiling sun"],
+  ["puppy-park", "Puppy in the Park", "animals", ["animals", "easy"], "a happy puppy with floppy ears sitting in a park with a round tree, a ball, bushes and a sunny sky"],
+  ["owl-night", "Owl at Night", "animals", ["animals", "detailed"], "a cute owl perched on a branch at night with a crescent moon, stars and two pine trees"],
+  ["fish-reef", "Fish on the Reef", "animals", ["animals", "detailed"], "three tropical fish swimming over a coral reef with seaweed, bubbles and shells"],
+  ["whale-ocean", "Whale in the Ocean", "animals", ["animals", "easy"], "a friendly whale spouting water in the ocean with waves, a small fish and clouds"],
+  ["bunny-meadow", "Bunny in the Meadow", "animals", ["animals", "easy"], "a cute bunny with long ears sitting among meadow flowers, a butterfly and a sunny sky"],
+  ["fox-forest", "Fox in the Forest", "animals", ["animals", "detailed"], "a sleepy fox curled up in a forest clearing with pine trees, mushrooms and falling leaves"],
+  ["bear-forest", "Bear in the Forest", "animals", ["animals", "easy"], "a friendly bear cub standing in a forest with pine trees, a log and a butterfly"],
+  ["panda-bamboo", "Panda with Bamboo", "animals", ["animals", "easy"], "a cute panda eating bamboo shoots with bamboo stalks and leaves around it"],
+  ["lion-savanna", "Lion on the Savanna", "animals", ["animals", "detailed"], "a lion with a big mane sitting on the savanna with an acacia tree, the sun and tall grass"],
+  ["tiger-jungle", "Tiger in the Jungle", "animals", ["animals", "detailed"], "a tiger cub walking through the jungle with big leaves, vines and a butterfly"],
+  ["elephant-pond", "Elephant at the Pond", "animals", ["animals", "detailed"], "a baby elephant spraying water at a pond with reeds, a bird and palm leaves"],
+  ["penguin-ice", "Penguin on the Ice", "animals", ["animals", "easy"], "a cute penguin standing on an ice floe with snowflakes, an iceberg and a fish jumping"],
+  ["koala-tree", "Koala in the Tree", "animals", ["animals", "easy"], "a koala hugging a eucalyptus branch with leaves, a cloud and a small bird"],
+  ["hedgehog-autumn", "Hedgehog in Autumn", "animals", ["animals", "detailed"], "a hedgehog carrying a leaf on its back among mushrooms, acorns and autumn leaves"],
+  ["turtle-reef", "Turtle on the Reef", "animals", ["animals", "detailed"], "a sea turtle swimming over a coral reef with striped fish, seaweed and bubbles"],
+  ["octopus-cave", "Octopus in the Cave", "animals", ["animals", "detailed"], "a smiling octopus with curly tentacles in an underwater cave with shells, starfish and bubbles"],
+  ["crab-beach", "Crab on the Beach", "animals", ["animals", "easy"], "a cheerful crab on a sandy beach with a starfish, shells, a bucket and a spade"],
+  ["snail-garden", "Snail in the Garden", "animals", ["animals", "easy"], "a snail with a spiral shell on a big leaf with flowers, a mushroom and a ladybug"],
+  ["bee-flowers", "Bee on the Flowers", "animals", ["animals", "easy"], "a smiling bee flying above a patch of big daisies with a sun and small clouds"],
+  ["ladybug-leaf", "Ladybug on a Leaf", "animals", ["animals", "easy"], "a big ladybug with spots on a leaf with smaller ladybugs, grass and a flower"],
+  ["butterfly-garden", "Butterfly in the Garden", "animals", ["animals", "detailed"], "a butterfly with big patterned wings above garden flowers, a snail and a sun"],
+  ["dino-volcano", "Dinosaur and Volcano", "animals", ["animals", "detailed"], "a friendly long-necked dinosaur in front of a volcano with palm trees, rocks and small eggs"],
+  ["giraffe-savanna", "Giraffe on the Savanna", "animals", ["animals", "detailed"], "a tall giraffe eating leaves from an acacia tree with a sun, clouds and tall grass"],
+  ["deer-forest", "Deer in the Forest", "animals", ["animals", "detailed"], "a young deer with small antlers standing between pine trees with mushrooms and birds"],
+  ["sheep-farm", "Sheep on the Farm", "animals", ["animals", "easy"], "a fluffy sheep on a grassy hill with a barn, a fence and a sun"],
+  ["cow-barn", "Cow by the Barn", "animals", ["animals", "easy"], "a spotted cow standing by a red barn with a fence, hay bales and a sunny sky"],
+  ["pig-puddle", "Pig in the Puddle", "animals", ["animals", "easy"], "a happy pig splashing in a muddy puddle with a fence, a duck and clouds"],
+  ["frog-pond", "Frog at the Pond", "animals", ["animals", "easy"], "a smiling frog sitting on a lily pad with reeds, dragonflies, water lilies and a small turtle"],
+  ["monkey-vines", "Monkey in the Vines", "animals", ["animals", "detailed"], "a playful monkey hanging from a jungle vine with big leaves, bananas and a parrot"],
+
+  // ------------------------------------------------------------ vehicles
+  ["car-road", "Car on the Road", "vehicles", ["vehicles", "easy"], "a cute rounded car driving on a road with a tree, a house, clouds and the sun"],
+  ["race-car", "Race Car", "vehicles", ["vehicles", "easy"], "a race car with a big rear spoiler speeding on a track with checkered flags and speed lines"],
+  ["fire-truck", "Fire Truck", "vehicles", ["vehicles", "detailed"], "a fire truck with a ladder and lights parked by a fire hydrant with a Dalmatian, a house and clouds"],
+  ["school-bus", "School Bus", "vehicles", ["vehicles", "easy"], "a school bus on a road with a bus stop sign, trees and a crossing guard sign"],
+  ["steam-train", "Steam Train", "vehicles", ["vehicles", "detailed"], "a steam train with a locomotive, one carriage and smoke clouds on tracks through hills"],
+  ["airplane-sky", "Airplane in the Sky", "vehicles", ["vehicles", "easy"], "a small propeller airplane flying above clouds with a sun, birds and a rainbow"],
+  ["hot-air-balloon", "Hot Air Balloon", "vehicles", ["vehicles", "easy"], "a striped hot air balloon floating over hills with a basket, birds and clouds"],
+  ["rocket-space", "Rocket in Space", "vehicles", ["vehicles", "detailed"], "a rocket blasting off with flames, planets, stars, an astronaut helmet and a moon"],
+  ["sailboat-sea", "Sailboat at Sea", "vehicles", ["vehicles", "easy"], "a sailboat with two sails on the sea with waves, seagulls, a lighthouse and a sun"],
+  ["submarine-deep", "Submarine in the Deep", "vehicles", ["vehicles", "detailed"], "a yellow submarine with portholes and a periscope underwater with fish, seaweed and bubbles"],
+  ["tractor-farm", "Tractor on the Farm", "vehicles", ["vehicles", "easy"], "a tractor with big wheels in a field with hay bales, a scarecrow and a barn"],
+  ["bicycle-park", "Bicycle in the Park", "vehicles", ["vehicles", "easy"], "a bicycle with a basket of flowers leaning by a tree with a path, a bench and birds"],
+  ["helicopter-sky", "Helicopter in the Sky", "vehicles", ["vehicles", "easy"], "a helicopter with spinning rotor blades above hills, clouds and a small landing pad"],
+  ["dump-truck-site", "Dump Truck at the Site", "vehicles", ["vehicles", "detailed"], "a dump truck with a full load at a construction site with cones, a crane and a digger"],
+  ["monster-truck", "Monster Truck", "vehicles", ["vehicles", "detailed"], "a monster truck with huge wheels jumping over a ramp with flags, dust clouds and a crowd fence"],
+
+  // --------------------------------------------------------------- nature
+  ["lighthouse-coast", "Lighthouse on the Coast", "nature", ["nature", "detailed"], "a tall lighthouse on rocky cliffs with waves, a beam of light, seagulls and a sailboat"],
+  ["waterfall-jungle", "Waterfall in the Jungle", "nature", ["nature", "detailed"], "a waterfall between rocks with jungle leaves, a parrot, a frog and a pool"],
+  ["mountain-lake", "Mountain Lake", "nature", ["nature", "detailed"], "snow-capped mountains reflected in a lake with pine trees, a canoe and clouds"],
+  ["beach-island", "Beach Island", "nature", ["nature", "easy"], "a small island with a palm tree, a beach umbrella, shells, a starfish and a sailboat"],
+  ["cactus-desert", "Cactus in the Desert", "nature", ["nature", "easy"], "a big cactus with arms in the desert with rocks, a sun, a lizard and a tumbleweed"],
+  ["sunflower-field", "Sunflower Field", "nature", ["nature", "detailed"], "a field of tall sunflowers with a butterfly, a bee, a fence and a bright sun"],
+  ["mushroom-glade", "Mushroom Glade", "nature", ["nature", "easy"], "big spotted mushrooms in a glade with a snail, ferns, a log and a butterfly"],
+  ["rainbow-meadow", "Rainbow Meadow", "nature", ["nature", "easy"], "a big rainbow over a meadow with flowers, a tree, clouds and birds"],
+  ["garden-gate", "Garden Gate", "nature", ["nature", "detailed"], "an arched garden gate with climbing roses, a stone path, a watering can and butterflies"],
+  ["autumn-tree", "Autumn Tree", "nature", ["nature", "detailed"], "a big autumn tree dropping leaves with a swing, a pile of leaves and a squirrel"],
+  ["snow-forest", "Snow Forest", "nature", ["nature", "detailed"], "a snowy forest with pine trees, a snowman, animal tracks and falling snowflakes"],
+  ["volcano-island", "Volcano Island", "nature", ["nature", "detailed"], "a volcano island with smoke, palm trees, waves, a boat and flying birds"],
+  ["pond-lily", "Pond with Lilies", "nature", ["nature", "detailed"], "a quiet pond with lily pads, lotus flowers, a dragonfly, reeds and a frog"],
+  ["windmill-field", "Windmill in the Field", "nature", ["nature", "easy"], "a windmill with four sails in a tulip field with a path, clouds and birds"],
+  ["treehouse", "Treehouse", "nature", ["nature", "detailed"], "a wooden treehouse with a ladder, a rope swing, a lantern and a bird nest"],
+
+  // ----------------------------------------------------------------- food
+  ["birthday-cake", "Birthday Cake", "food", ["food", "easy"], "a three-layer birthday cake with candles, sprinkles, a plate and balloons"],
+  ["cupcake", "Cupcake", "food", ["food", "easy"], "a big cupcake with swirling frosting, a cherry on top and sprinkles, with a spoon"],
+  ["ice-cream-sundae", "Ice Cream Sundae", "food", ["food", "easy"], "an ice cream sundae in a tall glass with scoops, syrup, a wafer and a cherry"],
+  ["donut", "Donut", "food", ["food", "easy"], "a donut with icing and sprinkles next to a cup of cocoa and a napkin"],
+  ["pizza", "Pizza", "food", ["food", "detailed"], "a whole pizza with slices, toppings, a pizza cutter and a checkered tablecloth"],
+  ["burger", "Burger", "food", ["food", "detailed"], "a tall burger with layers of lettuce, tomato, cheese and a sesame bun, with fries"],
+  ["fruit-basket", "Fruit Basket", "food", ["food", "detailed"], "a woven basket full of apples, bananas, grapes, a pear and a strawberry"],
+  ["cookies-milk", "Cookies and Milk", "food", ["food", "easy"], "a plate of chocolate chip cookies with a glass of milk and a straw"],
+  ["lollipop", "Lollipops", "food", ["food", "easy"], "three big swirl lollipops with bows and sprinkles on a table"],
+  ["watermelon", "Watermelon Picnic", "food", ["food", "easy"], "slices of watermelon on a picnic blanket with a basket, ants and a sun"],
+  ["pancakes", "Pancake Stack", "food", ["food", "easy"], "a stack of pancakes with butter and syrup, berries and a fork"],
+  ["tea-party", "Tea Party", "food", ["food", "detailed"], "a teapot and two cups with saucers, a tiered cake stand and flowers"],
+
+  // --------------------------------------------------- fantasy and space
+  ["castle-hill", "Castle on the Hill", "fantasy", ["fantasy", "detailed"], "a fairytale castle with towers, flags, a drawbridge and a moat on a hill"],
+  ["unicorn-meadow", "Unicorn in the Meadow", "fantasy", ["fantasy", "detailed"], "a unicorn with a flowing mane standing in a flower meadow with a rainbow and butterflies"],
+  ["dragon-cave", "Dragon and Treasure", "fantasy", ["fantasy", "detailed"], "a friendly dragon guarding a pile of treasure in a cave with crystals and coins"],
+  ["mermaid-lagoon", "Mermaid Lagoon", "fantasy", ["fantasy", "detailed"], "a mermaid with long hair sitting on a rock in a lagoon with shells, fish and a starfish"],
+  ["fairy-garden", "Fairy Garden", "fantasy", ["fantasy", "detailed"], "a little fairy with wings among giant flowers, mushrooms and a tiny house"],
+  ["robot-workshop", "Robot Workshop", "fantasy", ["fantasy", "detailed"], "a friendly robot with antennas and gears in a workshop with tools and spare parts"],
+  ["wizard-tower", "Wizard Tower", "fantasy", ["fantasy", "detailed"], "a tall crooked wizard tower with a spiral staircase, a magic crystal and flying bats"],
+  ["astronaut-moon", "Astronaut on the Moon", "space", ["space", "detailed"], "an astronaut planting a flag on the moon with craters, Earth in the sky and stars"],
+  ["space-station", "Space Station", "space", ["space", "detailed"], "a space station with solar panels orbiting a planet with rockets and stars"],
+  ["treasure-chest", "Treasure Chest", "fantasy", ["fantasy", "detailed"], "an open treasure chest overflowing with coins, jewels and a crown on a sandy beach"],
+  ["pirate-ship", "Pirate Ship", "fantasy", ["fantasy", "detailed"], "a pirate ship with sails, a skull flag and a parrot on the sea with an island"],
+  ["phoenix-sky", "Phoenix in the Sky", "fantasy", ["fantasy", "detailed"], "a phoenix with wide feathered wings flying above clouds with the sun and stars"],
+  ["crystal-cave", "Crystal Cave", "fantasy", ["fantasy", "detailed"], "a cave full of glowing crystals with a small explorer, a lantern and bats"],
+
+  // -------------------------------------------------------------- holidays
+  ["snowman", "Snowman", "holidays", ["holidays", "easy"], "a snowman with a carrot nose, scarf, hat and twig arms with snowflakes and a bird"],
+  ["christmas-tree", "Christmas Tree", "holidays", ["holidays", "detailed"], "a decorated Christmas tree with baubles, a star, gifts and stockings"],
+  ["gingerbread-house", "Gingerbread House", "holidays", ["holidays", "detailed"], "a gingerbread house with candy canes, gumdrops, icing and a smiling gingerbread man"],
+  ["pumpkin-patch", "Pumpkin Patch", "holidays", ["holidays", "easy"], "a pumpkin patch with several pumpkins, a scarecrow, a moon and bats"],
+  ["easter-eggs", "Easter Eggs", "holidays", ["holidays", "detailed"], "decorated Easter eggs with patterns in a basket with a bunny, chicks and flowers"],
+  ["heart-balloons", "Heart Balloons", "holidays", ["holidays", "easy"], "a bunch of heart-shaped balloons with ribbons, clouds and a small bird"],
+  ["gift-boxes", "Gift Boxes", "holidays", ["holidays", "easy"], "three wrapped gift boxes with bows, ribbons and confetti"],
+  ["fireworks", "Fireworks Night", "holidays", ["holidays", "detailed"], "fireworks bursting over a small town skyline with stars and a moon"],
+  ["holiday-wreath", "Holiday Wreath", "holidays", ["holidays", "detailed"], "a round holiday wreath with leaves, berries, a bow and a hanging ornament"],
+  ["birthday-balloons", "Birthday Balloons", "holidays", ["holidays", "easy"], "a bunch of balloons with a party hat, a cake slice and confetti"],
+
+  // -------------------------------------------------------------- patterns
+  ["mandala-flowers", "Flower Mandala", "mandala", ["mandala", "detailed"], "a circular mandala made of concentric flower petals and leaves, perfectly symmetrical"],
+  ["mandala-stars", "Star Mandala", "mandala", ["mandala", "detailed"], "a circular mandala with star shapes, dots and geometric rings, perfectly symmetrical"],
+  ["mandala-butterflies", "Butterfly Mandala", "mandala", ["mandala", "detailed"], "a circular mandala of butterflies and swirls, perfectly symmetrical"],
+  ["stained-glass", "Stained Glass", "mandala", ["mandala", "detailed"], "a stained glass window with geometric panels, a central rose and arched frame"],
+  ["doodle-cats", "Doodle Cats", "mandala", ["mandala", "detailed"], "a playful doodle pattern of many cats in different poses filling the page"],
+];

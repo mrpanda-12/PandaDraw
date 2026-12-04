@@ -7,6 +7,7 @@
     "dev": "vite",
     "build": "tsc && vite build",
     "catalog": "node scripts/build-catalog.mjs",
+    "presets": "node scripts/import-presets.mjs",
     "preview": "vite preview",
     "tauri": "tauri",
     "android:init": "tauri android init",

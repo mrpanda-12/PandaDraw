@@ -1,0 +1,10 @@
+{
+  "id": "pizza",
+  "title": "Pizza",
+  "category": "food",
+  "tags": [
+    "food",
+    "detailed"
+  ],
+  "createdAt": "2026-11-18T12:00:00.000Z"
+}

@@ -20,6 +20,8 @@ export type Outline = {
   path: string;
   stroke: string;
   width: number;
+  /** Treated as solid ink and filled (even-odd) instead of stroked. */
+  fill?: string;
 };
 
 export type DrawingDocument = {

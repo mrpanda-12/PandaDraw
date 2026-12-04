@@ -2,7 +2,7 @@
 export const CATALOG = {
   owner: "mrpanda-12",
   repo: "PandaDraw",
-  branch: "main",
+  branch: "master",
   manifestPath: "templates/catalog.json",
   templatesRoot: "templates",
 } as const;

@@ -29,7 +29,9 @@ export function documentToXml(document: DrawingDocument): string {
     lines.push(
       `  <outline d="${escapeAttribute(outline.path)}" stroke="${escapeAttribute(
         outline.stroke,
-      )}" width="${outline.width}" />`,
+      )}" width="${outline.width}"${
+        outline.fill ? ` fill="${escapeAttribute(outline.fill)}"` : ""
+      } />`,
     );
   }
   lines.push("</pdt>");

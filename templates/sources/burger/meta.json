@@ -1,0 +1,10 @@
+{
+  "id": "burger",
+  "title": "Burger",
+  "category": "food",
+  "tags": [
+    "food",
+    "detailed"
+  ],
+  "createdAt": "2026-11-18T06:00:00.000Z"
+}

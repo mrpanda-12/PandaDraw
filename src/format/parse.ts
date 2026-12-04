@@ -111,10 +111,12 @@ export function parseDocumentXml(xml: string): ParseResult {
       continue;
     }
     const widthValue = numberOf(attribute(element, "width"));
+    const fillValue = attribute(element, "fill")?.trim();
     outlines.push({
       path,
       stroke: colorOf(attribute(element, "stroke"), "#1f2937"),
       width: widthValue !== null && widthValue > 0 ? widthValue : 4,
+      ...(fillValue ? { fill: colorOf(fillValue, "#1f2937") } : {}),
     });
   }
 

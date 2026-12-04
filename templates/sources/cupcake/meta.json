@@ -1,0 +1,10 @@
+{
+  "id": "cupcake",
+  "title": "Cupcake",
+  "category": "food",
+  "tags": [
+    "food",
+    "easy"
+  ],
+  "createdAt": "2026-11-19T06:00:00.000Z"
+}

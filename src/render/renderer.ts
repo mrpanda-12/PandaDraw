@@ -38,6 +38,12 @@ export function renderOutlines(
   ctx.lineCap = "round";
   ctx.lineJoin = "round";
   document.outlines.forEach((outline, index) => {
+    if (outline.fill) {
+      // Traced line art: the ink itself is a solid shape, holes included.
+      ctx.fillStyle = colors?.get(index) ?? outline.fill;
+      ctx.fill(cachedPath(outline.path), "evenodd");
+      return;
+    }
     ctx.strokeStyle = colors?.get(index) ?? outline.stroke;
     ctx.lineWidth = outline.width;
     ctx.stroke(cachedPath(outline.path));

@@ -448,14 +448,14 @@ Pinned in `src/config.ts`:
 export const CATALOG = {
   owner: "mrpanda-12",
   repo: "PandaDraw",
-  branch: "main",
+  branch: "master",
   manifestPath: "templates/catalog.json",
   templatesRoot: "templates",
 };
 ```
 
 Every URL is derived from that, e.g.
-`https://raw.githubusercontent.com/mrpanda-12/PandaDraw/main/templates/catalog.json`
+`https://raw.githubusercontent.com/mrpanda-12/PandaDraw/master/templates/catalog.json`
 (CDN, no token, no API key, no rate limit). One constant, later overridable from
 a settings screen.
 
@@ -574,7 +574,7 @@ packaging because it depends on the working renderer and library.
 
 ## 10. Still open
 
-- Default branch is assumed `main`; tell me if PandaDraw's is still `master`.
+- Catalog branch is `master` (changed from the originally assumed `main`).
 - Browse currently always shows templates you've already started, with a small
   "started" dot. Say if you'd rather hide them.
 - A GitHub Action that runs `npm run catalog` on pushes to `templates/` is not

@@ -111,8 +111,12 @@ export function findOutlineAt(
   ctx.lineJoin = "round";
   for (let index = document.outlines.length - 1; index >= 0; index -= 1) {
     const outline = document.outlines[index];
-    ctx.lineWidth = outline.width + tolerance;
-    if (ctx.isPointInStroke(cachedPath(outline.path), point.x, point.y)) {
+    const path = cachedPath(outline.path);
+    if (
+      (outline.fill && ctx.isPointInPath(path, point.x, point.y, "evenodd")) ||
+      (ctx.lineWidth = outline.width + tolerance,
+      ctx.isPointInStroke(path, point.x, point.y))
+    ) {
       ctx.restore();
       return index;
     }

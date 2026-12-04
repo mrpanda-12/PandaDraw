@@ -27,6 +27,40 @@ A `.pdt` (PandaDraw Template) is a zip archive with a single `document.xml`:
 
 The app exports finished artwork as PNG or JPEG; `.pdt` is never written by hand.
 
+### Filled outlines
+
+An outline can carry `fill` instead of being stroked:
+
+```xml
+<outline d="M ... Z" fill="#1f2937" width="12" />
+```
+
+This is how the illustrated presets keep their ink: every traced line is a
+solid shape (even-odd fill, so enclosed areas stay open), and the bucket can
+still recolor it by tapping. Prefer plain stroked outlines for hand-written
+templates.
+
+## The 100 presets
+
+`templates/sources/<id>/` holds 100 illustrated coloring pages. They were
+produced from generated line art and vectorized with
+`scripts/trace-template.py`; `scripts/presets/presets.data.mjs` lists the id,
+title, category, tags and scene prompt for each one, and
+`scripts/presets/images.json` maps the ids to the source images.
+
+Regenerating the vector documents needs Python 3 with OpenCV and NumPy:
+
+```bash
+python3 -m pip install --user numpy opencv-python-headless
+npm run presets   # download + trace each page into templates/sources/
+npm run catalog   # rebuild .pdt files, previews and catalog.json
+```
+
+Tracing turns white areas into fill regions (largest first) and ink into filled
+outlines, so closed lines stay closed for the bucket. Region counts are capped
+at 380 to stay inside the app's 400-region limit; the smallest specks are
+dropped.
+
 ## Adding a template
 
 1. Create `templates/sources/<id>/` with `meta.json` and `document.xml`.
