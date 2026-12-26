@@ -9,6 +9,11 @@ import {
   writeFile as writeUriFile,
   type FsUri,
 } from "tauri-plugin-android-fs-api";
+import {
+  failure,
+  formatTechnicalError,
+  type PandaDrawError,
+} from "../app/errors";
 import type { DrawingDocument, PaintCommand } from "../format/types";
 import { renderScene } from "./renderer";
 
@@ -32,7 +37,7 @@ export type SaveResult =
       /** Absolute path when the native save reports one. */
       path?: string;
     }
-  | { status: "failed" };
+  | { status: "failed"; error?: string };
 
 export function exportImageSize(document: DrawingDocument): ImageSize {
   const scale = Math.min(
@@ -116,7 +121,7 @@ async function saveToGallery(
   dataUrl: string,
   fileName: string,
   mimeType: string,
-): Promise<boolean> {
+): Promise<PandaDrawError | null> {
   let uri: FsUri | null = null;
   try {
     uri = await createNewPublicImageFile(
@@ -129,7 +134,7 @@ async function saveToGallery(
     await writeUriFile(uri, dataUrlBytes(dataUrl));
     await setPublicFilePending(uri, false);
     await scanPublicFile(uri);
-    return true;
+    return null;
   } catch (error) {
     console.error("saveToGallery failed", error);
     if (uri) {
@@ -139,7 +144,7 @@ async function saveToGallery(
         // Best effort: never fail the save because cleanup failed.
       }
     }
-    return false;
+    return failure("save image", error);
   }
 }
 
@@ -156,7 +161,10 @@ async function saveWithRust(
     return { status: "saved", destination: "pictures", path };
   } catch (error) {
     console.error("save_export failed", error);
-    return { status: "failed" };
+    return {
+      status: "failed",
+      error: formatTechnicalError(failure("save image", error), "save image"),
+    };
   }
 }
 
@@ -170,28 +178,46 @@ export async function saveImage(
   dataUrl: string,
   fileName: string,
 ): Promise<SaveResult> {
-  if (!dataUrl) return { status: "failed" };
+  if (!dataUrl) {
+    return {
+      status: "failed",
+      error: formatTechnicalError(
+        failure("save image", new Error("the image is empty")),
+        "save image",
+      ),
+    };
+  }
 
   if (isTauri()) {
     if (onAndroid()) {
       // A plain file write lands in an app-private folder that no gallery or
       // file manager shows, so MediaStore is the only honest target here.
-      const gallery = await saveToGallery(
+      const galleryError = await saveToGallery(
         dataUrl,
         fileName,
         dataUrlMimeType(dataUrl),
       );
-      return gallery
-        ? { status: "saved", destination: "gallery" }
-        : { status: "failed" };
+      return galleryError
+        ? {
+            status: "failed",
+            error: formatTechnicalError(galleryError, "save image"),
+          }
+        : { status: "saved", destination: "gallery" };
     }
 
     return saveWithRust(dataUrl, fileName);
   }
 
-  return downloadImage(dataUrl, fileName)
-    ? { status: "saved", destination: "downloads" }
-    : { status: "failed" };
+  if (downloadImage(dataUrl, fileName)) {
+    return { status: "saved", destination: "downloads" };
+  }
+  return {
+    status: "failed",
+    error: formatTechnicalError(
+      failure("save image", new Error("the browser refused the download")),
+      "save image",
+    ),
+  };
 }
 
 /** Browser-only fallback: a link with a `download` attribute. */

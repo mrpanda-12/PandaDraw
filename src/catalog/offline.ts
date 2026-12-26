@@ -1,4 +1,4 @@
-import { readJson, removeKey, writeJson } from "../storage/local";
+import { listKeys, readJson, removeKey, writeJson } from "../storage/local";
 import type { CatalogTemplate } from "./types";
 
 /**
@@ -62,7 +62,11 @@ export function putOffline(
 
   const nextIndex = index().filter((item) => item.id !== template.id);
   nextIndex.push({ id: template.id, sizeBytes: record.sizeBytes });
-  writeJson(INDEX_KEY, nextIndex);
+  if (!writeJson(INDEX_KEY, nextIndex)) {
+    // An unindexed record could never be evicted again, so undo it.
+    removeKey(entryKey(template.id));
+    return false;
+  }
   return true;
 }
 
@@ -90,6 +94,17 @@ export function evictOffline(characters: number): number {
     }
   }
   if (freed > 0) writeJson(INDEX_KEY, kept);
+  // Records missing from the index (for example after a failed index write)
+  // would hold space forever, so sweep them too while more room is needed.
+  if (freed < characters) {
+    const known = new Set(kept.map((item) => item.id));
+    for (const key of listKeys("offline:")) {
+      const id = key.slice("offline:".length);
+      if (known.has(id)) continue;
+      removeKey(key);
+      freed += 1;
+    }
+  }
   return freed;
 }
 

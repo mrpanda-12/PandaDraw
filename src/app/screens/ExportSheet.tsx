@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import type { DrawingDocument, PaintCommand } from "../../format/types";
 import { useT } from "../../i18n";
+import { useSettings } from "../../storage/settings";
 import {
   exportFileName,
   exportImageSize,
@@ -24,6 +25,7 @@ const FORMATS: Array<{ value: ExportFormat; label: string }> = [
 
 export function ExportSheet({ document, commands, title, onClose }: Props) {
   const t = useT();
+  const settings = useSettings();
   const [format, setFormat] = useState<ExportFormat>("png");
   const [preview, setPreview] = useState("");
   const [saving, setSaving] = useState(false);
@@ -43,11 +45,16 @@ export function ExportSheet({ document, commands, title, onClose }: Props) {
     setSaving(false);
   };
 
+  const technicalError =
+    settings.technicalErrors && saveState && saveState.status === "failed"
+      ? (saveState.error ?? null)
+      : null;
+
   const statusText =
     saveState === null
       ? t("export.hint")
       : saveState.status === "failed"
-        ? t("export.failed")
+        ? (technicalError ?? t("export.failed"))
         : saveState.path
           ? t("export.savedTo", { path: saveState.path })
           : saveState.destination === "gallery"
@@ -113,7 +120,7 @@ export function ExportSheet({ document, commands, title, onClose }: Props) {
             saveState === null
               ? ""
               : saveState.status === "failed"
-                ? "export-blocked"
+                ? `export-blocked${technicalError ? " export-technical" : ""}`
                 : "export-saved"
           }`}
           role="status"

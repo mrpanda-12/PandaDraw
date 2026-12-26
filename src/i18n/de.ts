@@ -23,6 +23,7 @@ export const de: Messages = {
   "common.redo": "Wiederholen",
   "common.saved": "Gespeichert",
   "common.saving": "Speichern…",
+  "common.saveFailed": "Nicht gespeichert",
 
   "library.title": "Deine Bilder",
   "library.count": "{count} Bilder",
@@ -64,6 +65,7 @@ export const de: Messages = {
   "editor.patternNone": "Einfarbig",
   "editor.lockedRegion": "Dieser Teil kann nicht gefüllt werden",
   "editor.untitled": "Ohne Titel",
+  "editor.leaveUnsaved": "Dein Bild konnte nicht gespeichert werden. Trotzdem verlassen?",
   "editor.topBarHint": "Stift, Radierer oder Füllen — tippe auf die Leinwand",
   "editor.export": "Exportieren",
 
@@ -94,6 +96,9 @@ export const de: Messages = {
   "settings.cacheUsed": "{size} an Vorlagen geladen",
   "settings.clearCache": "Geladene Vorlagen entfernen",
   "settings.clearConfirm": "Geladene Vorlagen entfernen? Deine eigenen Bilder bleiben.",
+  "settings.advanced": "Erweitert",
+  "settings.technicalErrors": "Technische Fehlermeldungen",
+  "settings.technicalErrorsHint": "Zeigt Fehler als Java-ähnlichen Backtrace mit Funktion, Datei und Zeile. Nützlich für Fehlerberichte.",
 
   "lang.label": "Sprache",
   "lang.en": "English",

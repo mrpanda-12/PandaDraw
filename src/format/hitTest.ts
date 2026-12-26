@@ -112,11 +112,19 @@ export function findOutlineAt(
   for (let index = document.outlines.length - 1; index >= 0; index -= 1) {
     const outline = document.outlines[index];
     const path = cachedPath(outline.path);
-    if (
-      (outline.fill && ctx.isPointInPath(path, point.x, point.y, "evenodd")) ||
-      (ctx.lineWidth = outline.width + tolerance,
-      ctx.isPointInStroke(path, point.x, point.y))
-    ) {
+    if (outline.fill) {
+      // Traced ink is a solid shape whose holes stay open (even-odd). Only a
+      // tap that lands on the ink itself recolors the line; testing the
+      // contour with a touch tolerance would swallow the small holes inside
+      // the ink and recolor the outline instead of filling the hole.
+      if (ctx.isPointInPath(path, point.x, point.y, "evenodd")) {
+        ctx.restore();
+        return index;
+      }
+      continue;
+    }
+    ctx.lineWidth = outline.width + tolerance;
+    if (ctx.isPointInStroke(path, point.x, point.y)) {
       ctx.restore();
       return index;
     }

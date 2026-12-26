@@ -21,6 +21,7 @@ export const en = {
   "common.redo": "Redo",
   "common.saved": "Saved",
   "common.saving": "Saving…",
+  "common.saveFailed": "Couldn't save",
 
   "library.title": "Your art",
   "library.count": "{count} drawings",
@@ -62,6 +63,7 @@ export const en = {
   "editor.patternNone": "Solid color",
   "editor.lockedRegion": "This part can't be filled",
   "editor.untitled": "Untitled",
+  "editor.leaveUnsaved": "Your drawing could not be saved. Leave anyway?",
   "editor.topBarHint": "Pen, eraser or fill — tap the canvas",
   "editor.export": "Export",
 
@@ -92,6 +94,9 @@ export const en = {
   "settings.cacheUsed": "{size} of templates downloaded",
   "settings.clearCache": "Remove downloaded templates",
   "settings.clearConfirm": "Remove downloaded templates? Your own drawings are not affected.",
+  "settings.advanced": "Advanced",
+  "settings.technicalErrors": "Technical error messages",
+  "settings.technicalErrorsHint": "Show errors as a Java-style backtrace with the function, file and line. Useful for bug reports.",
 
   "lang.label": "Language",
   "lang.en": "English",

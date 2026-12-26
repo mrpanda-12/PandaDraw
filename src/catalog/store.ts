@@ -1,6 +1,7 @@
 import { useEffect, useSyncExternalStore } from "react";
+import { failure } from "../app/errors";
 import { fetchTemplateDocument } from "./download";
-import { isOffline, putOffline } from "./offline";
+import { evictOffline, isOffline, putOffline } from "./offline";
 import { prefetchTemplates, type DownloadState } from "./prefetch";
 import { loadCatalog } from "./sync";
 import type { CatalogTemplate } from "./types";
@@ -102,7 +103,13 @@ export async function downloadTemplate(
   markDownload(template.id, "downloading");
   try {
     const xml = await fetchTemplateDocument(template);
-    if (!putOffline(template, xml)) throw new Error("Out of storage");
+    if (!putOffline(template, xml)) {
+      // The cache filled up: free older cached templates and retry once.
+      evictOffline(xml.length);
+      if (!putOffline(template, xml)) {
+        throw failure("download", new Error("Out of storage"));
+      }
+    }
     markDownload(template.id, "offline");
     return xml;
   } catch (error) {
