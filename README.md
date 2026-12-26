@@ -2,11 +2,9 @@
 
 > ## ⚠️ Disclaimer
 >
-> **This is a vibe coding project, made just for fun.**
+> **PandaDraw is a vibecoded hobby project, made for fun.**
 >
-> It is **not** a real or serious product. Do not use it for anything important.
-> The code was mostly written by an AI, and the author does **not** really read or review it.
-> It may be buggy, insecure or break without warning. Use it at your own risk.
+> It is not a serious product and not meant for real use. It may be buggy or break at any time. Use it at your own risk.
 
 A coloring and drawing app (Tauri 2 + React 19 + TypeScript + Vite) for desktop and Android.
 
