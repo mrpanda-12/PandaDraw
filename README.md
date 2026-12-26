@@ -1,16 +1,27 @@
 # PandaDraw
 
-A coloring and drawing app (Tauri 2 + React 19 + TypeScript + Vite).
+> ## ⚠️ Disclaimer
+>
+> **This is a vibe coding project, made just for fun.**
+>
+> It is **not** a real or serious product. Do not use it for anything important.
+> The code was mostly written by an AI, and the author does **not** really read or review it.
+> It may be buggy, insecure or break without warning. Use it at your own risk.
 
-## Templates
+A coloring and drawing app (Tauri 2 + React 19 + TypeScript + Vite) for desktop and Android.
 
-114 coloring pages live in `templates/`: 103 illustrated ones (including four
-dinosaur pages) plus 11 extra-simple beginner pages with big shapes and few
-regions. The app downloads the
-catalog from the `master` branch of `github.com/mrpanda-12/PandaDraw`, so the
-folder has to be pushed there for the online catalog to show them; until then
-the app keeps using its bundled starter pages. See `templates/README.md` for
-the `.pdt` format and the `npm run presets` / `npm run catalog` pipeline.
+## Features
+
+- 114 coloring pages in `templates/`: 103 illustrated ones (including four dinosaur pages) plus 11 extra-simple beginner pages with big shapes and few regions.
+- Paint bucket, pen, eraser, patterns, color picker, undo and redo.
+- Drawings are saved in IndexedDB and stay on the device.
+- Offline template cache, so pages work without a connection.
+- Export as PNG or JPEG (saves to the gallery on Android).
+- Settings: language (English/German), child mode, download limits, and a "Technical error messages" switch that shows errors as a Java-style backtrace.
+- A GitHub Actions workflow builds an Android APK on every push to `master`. Add the `ANDROID_KEYSTORE_*` secrets to get a signed release APK, as in `.github/workflows/android-apk.yml`.
+
+The app downloads the catalog from the `master` branch of `github.com/mrpanda-12/PandaDraw`.
+See `templates/README.md` for the `.pdt` format and the `npm run presets` / `npm run catalog` pipeline.
 
 ## Android
 
@@ -37,7 +48,7 @@ publish updates: Android only accepts updates signed with the same key.
 
 The release APK is written to
 `src-tauri/gen/android/app/build/outputs/apk/universal/release/app-universal-release.apk`
-(all ABIs, ~19 MB) and can be installed with `adb install -r <file>` or by
+(all ABIs, ~25 MB) and can be installed with `adb install -r <file>` or by
 copying it to the phone. If an older PandaDraw build signed with a different
 key is already installed, uninstall it first
 (`adb uninstall com.elias.pandadraw`).
