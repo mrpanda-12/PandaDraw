@@ -12,6 +12,7 @@ import type { PatternId } from "../../format/types";
 import { PATTERN_IDS } from "../../render/paint";
 import { lineColorOf } from "../../render/renderer";
 import { useSettings } from "../../storage/settings";
+import { TechError } from "../../ui/TechError";
 import { Toast } from "../../ui/Toast";
 import { patternCss } from "../../ui/patternCss";
 import {
@@ -83,8 +84,26 @@ export function EditorScreen({ id }: { id: string }) {
 
   const childMode = settings.childMode;
 
-  // Save pending paint if the editor unmounts (back gesture, app background).
-  useEffect(() => () => flushRef.current(), []);
+  // Save pending paint if the editor unmounts (back gesture) or the app is
+  // sent to the background before the autosave timer fires.
+  useEffect(() => () => {
+    flushRef.current();
+  }, []);
+
+  useEffect(() => {
+    const flush = () => {
+      flushRef.current();
+    };
+    const onVisibility = () => {
+      if (document.visibilityState === "hidden") flush();
+    };
+    window.addEventListener("pagehide", flush);
+    document.addEventListener("visibilitychange", onVisibility);
+    return () => {
+      window.removeEventListener("pagehide", flush);
+      document.removeEventListener("visibilitychange", onVisibility);
+    };
+  }, []);
 
   // Keep the typed hex in sync when a swatch, the picker or a pattern changes it.
   useEffect(() => setHexDraft(color), [color]);
@@ -109,6 +128,10 @@ export function EditorScreen({ id }: { id: string }) {
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [artwork.undo, artwork.redo]);
 
+  // The backtrace panel can be closed; a new error opens it again.
+  const [dismissedError, setDismissedError] = useState<string | null>(null);
+  useEffect(() => setDismissedError(null), [artwork.saveError]);
+
   if (!artwork.document) {
     return (
       <div className="editor-message">
@@ -129,9 +152,24 @@ export function EditorScreen({ id }: { id: string }) {
   }
 
   const leave = () => {
-    artwork.flush();
+    const saveFailure = artwork.flush();
+    if (saveFailure) {
+      const message = settings.technicalErrors
+        ? saveFailure
+        : t("editor.leaveUnsaved");
+      if (!window.confirm(message)) return;
+    }
     navigate({ name: "library" });
   };
+
+  const technical = settings.technicalErrors;
+  const techError =
+    technical &&
+    artwork.status === "error" &&
+    artwork.saveError &&
+    artwork.saveError !== dismissedError
+      ? (artwork.saveError ?? null)
+      : null;
 
   const tools: Array<[Tool, ComponentType<{ size?: number }>, string]> = [
     ["pen", PenIcon, t("editor.pen")],
@@ -158,8 +196,21 @@ export function EditorScreen({ id }: { id: string }) {
           aria-label={t("editor.untitled")}
           onChange={(event) => artwork.rename(event.currentTarget.value)}
         />
-        <span className={`save-status save-${artwork.status}`}>
-          {artwork.status === "saving" ? t("common.saving") : t("common.saved")}
+        <span
+          className={`save-status save-${artwork.status}`}
+          title={
+            technical && artwork.status === "error"
+              ? (artwork.saveError ?? undefined)
+              : undefined
+          }
+        >
+          {artwork.status === "saving"
+            ? t("common.saving")
+            : artwork.status === "error"
+              ? technical && artwork.saveError
+                ? artwork.saveError.split("\n")[0]
+                : t("common.saveFailed")
+              : t("common.saved")}
         </span>
         <div className="editor-actions">
           <button
@@ -387,6 +438,13 @@ export function EditorScreen({ id }: { id: string }) {
           commands={artwork.commands}
           title={artwork.title}
           onClose={() => setExporting(false)}
+        />
+      )}
+
+      {techError && (
+        <TechError
+          message={techError}
+          onClose={() => setDismissedError(techError)}
         />
       )}
 

@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import { failure, formatTechnicalError } from "../../app/errors";
 import { useI18n, useT, translateTag } from "../../i18n";
 import { loadTemplateDocument } from "../../catalog/download";
 import { filterTemplates, isNew, localizedTitle, tagCounts } from "../../catalog/filter";
@@ -10,9 +11,11 @@ import {
   useCatalog,
 } from "../../catalog/store";
 import type { CatalogTemplate } from "../../catalog/types";
-import { createEntry } from "../../storage/library";
+import { createEntry, lastLibraryFailure } from "../../storage/library";
+import { useSettings } from "../../storage/settings";
 import { AppBar } from "../../ui/AppBar";
 import { formatBytes, formatRelative } from "../../ui/format";
+import { TechError } from "../../ui/TechError";
 import { Toast } from "../../ui/Toast";
 import { SearchIcon } from "../../ui/icons";
 import { navigate } from "../router";
@@ -65,12 +68,14 @@ export function BrowseScreen() {
   const t = useT();
   const { language } = useI18n();
   const catalog = useCatalog();
+  const settings = useSettings();
   const [query, setQuery] = useState("");
   const [tags, setTags] = useState<string[]>([]);
   const [newOnly, setNewOnly] = useState(false);
   const [preview, setPreview] = useState<CatalogTemplate | null>(null);
   const [busy, setBusy] = useState(false);
   const [toast, setToast] = useState<string | null>(null);
+  const [techError, setTechError] = useState<string | null>(null);
 
   const tagsAvailable = useMemo(
     () => tagCounts(catalog.templates),
@@ -99,6 +104,15 @@ export function BrowseScreen() {
         : [...current, tag],
     );
 
+  /** Friendly toast normally; a Java-style backtrace when technical errors are on. */
+  const reportError = (friendly: string, what: string, error?: unknown) => {
+    if (!settings.technicalErrors) {
+      setToast(friendly);
+      return;
+    }
+    setTechError(formatTechnicalError(error ?? failure(what), what));
+  };
+
   const startDrawing = async (template: CatalogTemplate) => {
     setBusy(true);
     try {
@@ -108,12 +122,17 @@ export function BrowseScreen() {
         templateId: template.id,
       });
       if (!entry) {
-        setToast(t("browse.storageFull"));
+        reportError(
+          t("browse.storageFull"),
+          "create drawing",
+          lastLibraryFailure() ??
+            failure("create drawing", new Error("device storage is full")),
+        );
         return;
       }
       navigate({ name: "editor", id: entry.id });
-    } catch {
-      setToast(t("browse.downloadFailed"));
+    } catch (error) {
+      reportError(t("browse.downloadFailed"), "load template", error);
     } finally {
       setBusy(false);
     }
@@ -122,8 +141,8 @@ export function BrowseScreen() {
   const download = async (template: CatalogTemplate) => {
     try {
       await downloadTemplate(template);
-    } catch {
-      setToast(t("browse.downloadFailed"));
+    } catch (error) {
+      reportError(t("browse.downloadFailed"), "download", error);
     }
   };
 
@@ -270,6 +289,10 @@ export function BrowseScreen() {
           onStart={() => void startDrawing(preview)}
           onDownload={() => void download(preview)}
         />
+      )}
+
+      {techError && (
+        <TechError message={techError} onClose={() => setTechError(null)} />
       )}
 
       <Toast message={toast} onDismiss={() => setToast(null)} />
