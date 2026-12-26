@@ -732,6 +732,14 @@ p {
   color: #e02424;
 }
 
+.export-technical {
+  white-space: pre-wrap;
+  text-align: left;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.68rem;
+  line-height: 1.45;
+}
+
 .export-saved {
   color: #10894f;
 }
@@ -1367,6 +1375,43 @@ input[type="range"] {
 .toast-visible {
   opacity: 1;
   transform: translate(-50%, 0);
+}
+
+/* ---------- Technical error backtrace ---------- */
+
+.tech-error {
+  position: fixed;
+  left: 50%;
+  bottom: calc(16px + env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  z-index: 70;
+  width: min(760px, calc(100vw - 24px));
+  max-height: min(60dvh, 420px);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 14px;
+  background: var(--surface);
+  border: 1px solid #e02424;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.tech-error-text {
+  margin: 0;
+  overflow: auto;
+  white-space: pre;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.7rem;
+  line-height: 1.45;
+  color: var(--ink);
+  text-align: left;
+  user-select: text;
+}
+
+.tech-error-close {
+  align-self: flex-end;
+  flex-shrink: 0;
 }
 
 /* ---------- Landscape hint ---------- */

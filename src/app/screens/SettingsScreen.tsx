@@ -163,6 +163,30 @@ export function SettingsScreen() {
             </button>
           </div>
         </section>
+
+        <section className="settings-card">
+          <h2>{t("settings.advanced")}</h2>
+          <label className="setting-row">
+            <span className="setting-copy">
+              <span className="setting-title">
+                {t("settings.technicalErrors")}
+              </span>
+              <span className="setting-hint">
+                {t("settings.technicalErrorsHint")}
+              </span>
+            </span>
+            <input
+              type="checkbox"
+              className="switch"
+              checked={settings.technicalErrors}
+              onChange={(event) =>
+                updateSettings({
+                  technicalErrors: event.currentTarget.checked,
+                })
+              }
+            />
+          </label>
+        </section>
       </main>
 
       <Toast message={toast} onDismiss={() => setToast(null)} />
