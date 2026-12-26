@@ -33,3 +33,18 @@ export function removeKey(key: string): void {
     // ignore: nothing useful to do if storage is unavailable
   }
 }
+
+/** Stored keys under `prefix`, without the app prefix. */
+export function listKeys(prefix: string): string[] {
+  try {
+    const fullPrefix = PREFIX + prefix;
+    const keys: string[] = [];
+    for (let index = 0; index < window.localStorage.length; index += 1) {
+      const key = window.localStorage.key(index);
+      if (key && key.startsWith(fullPrefix)) keys.push(key.slice(PREFIX.length));
+    }
+    return keys;
+  } catch {
+    return [];
+  }
+}

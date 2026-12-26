@@ -10,6 +10,8 @@ export type Settings = {
   useMobileData: boolean;
   /** Bigger controls and fewer options in the editor. */
   childMode: boolean;
+  /** Show errors as a Java-style backtrace with file and line. */
+  technicalErrors: boolean;
 };
 
 export const DOWNLOAD_CAP_OPTIONS = [50, 100, 200, 500, 0] as const;
@@ -19,6 +21,7 @@ export const DEFAULT_SETTINGS: Settings = {
   maxAutoDownloadMb: 200,
   useMobileData: false,
   childMode: false,
+  technicalErrors: false,
 };
 
 const SETTINGS_KEY = "settings";
@@ -48,6 +51,10 @@ function normalize(raw: Partial<Settings>): Settings {
       typeof raw.childMode === "boolean"
         ? raw.childMode
         : DEFAULT_SETTINGS.childMode,
+    technicalErrors:
+      typeof raw.technicalErrors === "boolean"
+        ? raw.technicalErrors
+        : DEFAULT_SETTINGS.technicalErrors,
   };
 }
 
