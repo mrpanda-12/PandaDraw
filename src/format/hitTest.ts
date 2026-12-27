@@ -47,9 +47,32 @@ export function findRegionAt(
 }
 
 /**
- * Topmost outline whose stroke contains the point (with a touch tolerance), so
- * the fill bucket can color a line itself. Returns the outline index or null.
+ * Topmost region containing the point. If the point lands on an outline
+ * stroke between regions, probe in rings around it up to `radius` and return
+ * the first region found, so a tap on a line fills the shape next to it.
  */
+export function findRegionNear(
+  document: DrawingDocument,
+  point: Point,
+  radius: number,
+): Region | null {
+  const direct = findRegionAt(document, point);
+  if (direct || radius <= 0) return direct;
+  const steps = 16;
+  for (let ring = 1; ring <= 3; ring += 1) {
+    const distance = (radius * ring) / 3;
+    for (let step = 0; step < steps; step += 1) {
+      const angle = (step / steps) * Math.PI * 2;
+      const region = findRegionAt(document, {
+        x: point.x + Math.cos(angle) * distance,
+        y: point.y + Math.sin(angle) * distance,
+      });
+      if (region) return region;
+    }
+  }
+  return null;
+}
+
 /** Distance from a point to a line segment. */
 function distanceToSegment(
   point: Point,

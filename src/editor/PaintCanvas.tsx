@@ -5,11 +5,7 @@ import {
   useState,
   type PointerEvent as ReactPointerEvent,
 } from "react";
-import {
-  findCustomStrokeAt,
-  findOutlineAt,
-  findRegionAt,
-} from "../format/hitTest";
+import { findRegionNear } from "../format/hitTest";
 import type {
   DrawingDocument,
   FillPaint,
@@ -293,24 +289,14 @@ export function PaintCanvas({
 
       if (tool !== "fill") return;
 
-      // A tap on line art colors that line; otherwise fill the region behind.
-      const ink = brush.kind === "solid" ? brush.color : brush.colors[0];
+      // Outlines can never be colored with the bucket. A tap on a line fills
+      // the region next to it, so near the line the nearest region is used.
       // Keep the hit target roughly constant on screen, whatever the zoom.
       const tolerance = Math.min(
         40,
         Math.max(8, 9 / Math.max(0.01, transformRef.current.scale)),
       );
-      // Tapping your own paint must not recolor a template line that runs
-      // underneath it; fill the shape under the stroke instead.
-      const onOwnStroke = findCustomStrokeAt(commands, point, tolerance);
-      if (!onOwnStroke) {
-        const outlineIndex = findOutlineAt(document, point, tolerance);
-        if (outlineIndex !== null) {
-          onCommit({ kind: "outlineColor", index: outlineIndex, color: ink });
-          return;
-        }
-      }
-      const region = findRegionAt(document, point);
+      const region = findRegionNear(document, point, tolerance);
       if (!region) {
         // An empty page with no regions at all is the only place where a tap
         // means "colour the whole paper". Everywhere else a missing region is
